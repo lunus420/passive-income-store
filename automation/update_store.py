@@ -1,5 +1,62 @@
 import json
 import os
+import re
+
+# Adjective prefixes added by ai_enhancer.enhance_deal() — stripped when
+# normalising titles so an override still matches after re-enhancement
+# (the adjective is random per run, as is the deal id).
+ADJECTIVE_PREFIXES = [
+    "epic", "insane", "unbeatable", "must-have", "viral", "premium",
+    "exclusive", "savage", "brutal", "elite", "legendary", "extreme",
+]
+
+
+def normalize_title(title):
+    """Lowercase, strip the enhancer's adjective prefix and punctuation, and
+    collapse whitespace — so the same deal matches across daily re-runs even
+    though its id and adjective change every run."""
+    t = (title or "").lower().strip()
+    for adj in ADJECTIVE_PREFIXES:
+        if t.startswith(adj + ":"):
+            t = t[len(adj) + 1:].strip()
+            break
+    t = re.sub(r"[^a-z0-9]+", " ", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def load_overrides(automation_dir):
+    """Load automation/image_overrides.json if present. Returns
+    (by_link, by_title) dicts; empty dicts when the file is missing or
+    invalid, so a bad override file can never break the daily run."""
+    path = os.path.join(automation_dir, "image_overrides.json")
+    try:
+        with open(path, "r") as f:
+            data = json.load(f)
+        return data.get("by_link", {}) or {}, data.get("by_title", {}) or {}
+    except Exception as e:
+        print(f"Note: image overrides not applied ({e}).")
+        return {}, {}
+
+
+def apply_image_overrides(deals, by_link, by_title):
+    """Apply verified image overrides to every merged deal. Matching is by
+    exact deal link first, then by distinctive normalised-title fragment —
+    never by the random id, which changes on every daily run. Returns the
+    number of deals overridden."""
+    overridden = 0
+    for deal in deals:
+        image = by_link.get(deal.get("link", ""))
+        if not image:
+            norm = normalize_title(deal.get("title", ""))
+            for fragment, url in by_title.items():
+                if fragment and fragment in norm:
+                    image = url
+                    break
+        if image:
+            deal["image"] = image
+            overridden += 1
+    return overridden
+
 
 def update_products():
     base_dir = os.path.dirname(os.path.dirname(__file__))
@@ -43,6 +100,16 @@ def update_products():
 
     # Hand-added deals lead, then today's feed deals.
     merged_deals = kept + new_deals
+
+    # Durable picture fix: verified image overrides
+    # (automation/image_overrides.json) keyed by deal link / normalised
+    # title — never the random id — applied to every merged deal after
+    # enhancement, so corrected pictures survive every daily run.
+    by_link, by_title = load_overrides(os.path.dirname(__file__))
+    if by_link or by_title:
+        n = apply_image_overrides(merged_deals, by_link, by_title)
+        if n:
+            print(f"Applied {n} image override(s).")
 
     # Let's extract digitalProducts part (manual but simple for this demo)
     digital_start = content.find("const digitalProducts = [")
