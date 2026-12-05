@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "note": "Verified product pictures. Keys are stable fingerprints \u2014 exact deal link URL (by_link) or a distinctive normalised-title fragment (by_title). NEVER the random id: ai_enhancer re-randomises ids every daily run. Applied by automation/update_store.py to every merged deal after enhancement.",
+  "by_link": {
+    "https://www.amazon.com/dp/B012AP1AX8?tag=teknestorg420-20": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/896613/03/fnd/PNA/fmt/png/Men's-Crew-Socks-%5B6-Pack%5D",
+    "https://www.amazon.com/dp/B081LW6MWQ?tag=teknestorg420-20": "https://dsom-imager-prod.shipt.com/75669350100-60/c4b4326850502e2991ad2118581acf3a.png",
+    "https://www.amazon.com/dp/B09YHTQ?tag=teknestorg420-20": "https://m.media-amazon.com/images/I/81kJi3x893L.jpg",
+    "https://www.costco.com/p/-/spyder...lor%3Agray?ref=money_maker_2026": "https://m.media-amazon.com/images/I/91+DGd-h2GL._AC_SL3840_.jpg",
+    "https://www.amazon.com/dp/B0DRW7WRX3?tag=teknestorg420-20": "https://image-resizing.booztcdn.com/lego/lgo76450_cmulti_vnovariation_7.webp?has_webp=1&version=8af1a204cd02960accbd62131d713dcd&size=w900",
+    "https://www.amazon.com/dp/B00BHIRO7G?tag=teknestorg420-20": "https://static.slickdealscdn.com/attachment/3/5/9/9/2/0/450x450/15030493.thumb?webp=1"
+  },
+  "by_title": {
+    "6 pk puma men s athletic crew socks": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/896613/03/fnd/PNA/fmt/png/Men's-Crew-Socks-%5B6-Pack%5D",
+    "iberia garlic plantain chips": "https://dsom-imager-prod.shipt.com/75669350100-60/c4b4326850502e2991ad2118581acf3a.png",
+    "homexcel microfiber cleaning cloth": "https://m.media-amazon.com/images/I/81kJi3x893L.jpg",
+    "spyder full zip sweater jacket": "https://m.media-amazon.com/images/I/91+DGd-h2GL._AC_SL3840_.jpg",
+    "ninja fn090 crispi": "https://i5.walmartimages.com/asr/cdf8716f-502f-4842-a46c-a38f7e804169.8a7f5795acbb4ada23f958b202514dea.png",
+    "lego harry potter book nook": "https://image-resizing.booztcdn.com/lego/lgo76450_cmulti_vnovariation_7.webp?has_webp=1&version=8af1a204cd02960accbd62131d713dcd&size=w900",
+    "8bitdo sn30 pro": "https://cdn-files.hacom.vn/hacom/web/tay-cam-choi-game-8bitdo-sn30-pro-bluetooth-gamepad-hall-edition-g-classic-1.jpg",
+    "realemon 100 lemon juice": "https://static.slickdealscdn.com/attachment/3/5/9/9/2/0/450x450/15030493.thumb?webp=1"
+  }
+}
