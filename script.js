@@ -32,9 +32,10 @@ let cart = [];
 const PAYPAL_USER = "Explode420";
 const SOCIAL_LINKS = [
     { platform: "Twitter", icon: "fab fa-twitter", url: "https://twitter.com/teknest", color: "#1DA1F2" },
-    { platform: "Facebook", icon: "fab fa-facebook", url: "https://facebook.com/teknest", color: "#1877F2" },
+    { platform: "Facebook", icon: "fab fa-facebook", url: "https://facebook.com/61592849512754", color: "#1877F2" },
     { platform: "Reddit", icon: "fab fa-reddit", url: "https://reddit.com/r/teknestdeals", color: "#FF4500" },
     { platform: "Instagram", icon: "fab fa-instagram", url: "https://instagram.com/teknest", color: "#E4405F" },
+    { platform: "Threads", icon: "fab fa-threads", url: "https://www.threads.com/@explode_42069", color: "#000000" },
     { platform: "YouTube", icon: "fab fa-youtube", url: "https://youtube.com/@teknest", color: "#FF0000" }
 ];
 
