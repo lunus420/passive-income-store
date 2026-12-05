@@ -134,7 +134,7 @@ const affiliateProducts = [
         "source": "Slickdeals Food",
         "price": "$7.80",
         "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/d32f1a159_generated_image.png",
+        "image": "https://dsom-imager-prod.shipt.com/75669350100-60/c4b4326850502e2991ad2118581acf3a.png",
         "link": "https://www.amazon.com/dp/B081LW6MWQ?tag=teknestorg420-20",
         "badge": "HOT"
     },
@@ -211,7 +211,7 @@ const affiliateProducts = [
         "source": "Slickdeals Fashion",
         "price": "$23",
         "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/108234b53_generated_image.png",
+        "image": "https://m.media-amazon.com/images/I/91+DGd-h2GL._AC_SL3840_.jpg",
         "link": "https://www.costco.com/p/-/spyder...lor%3Agray?ref=money_maker_2026",
         "badge": "NEW"
     },
@@ -420,7 +420,7 @@ const affiliateProducts = [
         "source": "Slickdeals Home",
         "price": "$15",
         "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
+        "image": "https://m.media-amazon.com/images/I/81kJi3x893L.jpg",
         "link": "https://www.amazon.com/dp/B09YHTQ?tag=teknestorg420-20",
         "badge": "NEW"
     },
@@ -640,7 +640,7 @@ const affiliateProducts = [
         "source": "Slickdeals Fashion",
         "price": "$23",
         "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/108234b53_generated_image.png",
+        "image": "https://m.media-amazon.com/images/I/91+DGd-h2GL._AC_SL3840_.jpg",
         "link": "https://www.costco.com/p/-/spyder...lor%3Agray?ref=money_maker_2026",
         "badge": "VIRAL"
     },
@@ -695,7 +695,7 @@ const affiliateProducts = [
         "source": "Slickdeals Home",
         "price": "$15",
         "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
+        "image": "https://m.media-amazon.com/images/I/81kJi3x893L.jpg",
         "link": "https://www.amazon.com/dp/B09YHTQ?tag=teknestorg420-20",
         "badge": "SALE"
     },
@@ -1025,7 +1025,7 @@ const affiliateProducts = [
         "source": "Slickdeals Home",
         "price": "$15",
         "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
+        "image": "https://m.media-amazon.com/images/I/81kJi3x893L.jpg",
         "link": "https://www.amazon.com/dp/B09YHTQ?tag=teknestorg420-20",
         "badge": "SALE"
     },
@@ -1322,7 +1322,7 @@ const affiliateProducts = [
         "source": "Slickdeals Fashion",
         "price": "$23",
         "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/108234b53_generated_image.png",
+        "image": "https://m.media-amazon.com/images/I/91+DGd-h2GL._AC_SL3840_.jpg",
         "link": "https://www.costco.com/p/-/spyder...lor%3Agray?ref=money_maker_2026",
         "badge": "NEW"
     },
@@ -1476,7 +1476,7 @@ const affiliateProducts = [
         "source": "Slickdeals Home",
         "price": "$15",
         "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
+        "image": "https://m.media-amazon.com/images/I/81kJi3x893L.jpg",
         "link": "https://www.amazon.com/dp/B09YHTQ?tag=teknestorg420-20",
         "badge": "HOT"
     },
@@ -1674,7 +1674,7 @@ const affiliateProducts = [
         "source": "Slickdeals Home",
         "price": "$15",
         "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
+        "image": "https://m.media-amazon.com/images/I/81kJi3x893L.jpg",
         "link": "https://www.amazon.com/dp/B09YHTQ?tag=teknestorg420-20",
         "badge": "NEW"
     },
@@ -1960,7 +1960,7 @@ const affiliateProducts = [
         "source": "Slickdeals Home",
         "price": "$15",
         "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
+        "image": "https://m.media-amazon.com/images/I/81kJi3x893L.jpg",
         "link": "https://www.amazon.com/dp/B09YHTQ?tag=teknestorg420-20",
         "badge": "NEW"
     },
@@ -2092,19 +2092,8 @@ const affiliateProducts = [
         "source": "Slickdeals Fashion",
         "price": "$23",
         "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/108234b53_generated_image.png",
+        "image": "https://m.media-amazon.com/images/I/91+DGd-h2GL._AC_SL3840_.jpg",
         "link": "https://www.costco.com/p/-/spyder...lor%3Agray?ref=money_maker_2026",
-        "badge": "NEW"
-    },
-    {
-        "id": 6293,
-        "title": "Brutal: New: Ugmonk Utility Tote (Olive) $29.00",
-        "category": "Other",
-        "source": "Ugmonk",
-        "price": "$29.00",
-        "originalPrice": "---",
-        "image": "https://cdn.shopify.com/s/files/1/0167/4484/files/tote-olive-1.jpg?v=1793117266",
-        "link": "https://ugmonk.com/products/ugmonk-utility-tote-olive?ref=moment_partner_2026",
         "badge": "NEW"
     },
     {
@@ -2345,7 +2334,7 @@ const affiliateProducts = [
         "source": "Slickdeals Fashion",
         "price": "$23",
         "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/108234b53_generated_image.png",
+        "image": "https://m.media-amazon.com/images/I/91+DGd-h2GL._AC_SL3840_.jpg",
         "link": "https://www.costco.com/p/-/spyder...lor%3Agray?ref=money_maker_2026",
         "badge": "NEW"
     },
@@ -2625,17 +2614,6 @@ const affiliateProducts = [
         "badge": "NEW"
     },
     {
-        "id": 4775,
-        "title": "Premium: New: Ridge Wallet - New York Yankees $99.00",
-        "category": "Other",
-        "source": "Ridge Gear",
-        "price": "$99.00",
-        "originalPrice": "---",
-        "image": "https://cdn.shopify.com/s/files/1/0613/6213/files/NYYankees-Wallet-RenderFront_796e70ab-cdbe-4b19-9e3c-93e36cffe9ae.webp?v=1795125589",
-        "link": "https://www.ridge.com/products/ridge-wallet-new-york-yankees?ref=moment_partner_2026",
-        "badge": "TOP PICK"
-    },
-    {
         "id": 1984,
         "title": "Legendary: Donkey Kong Bananza (Switch 2) $50 + Free S&H",
         "category": "Other",
@@ -2686,7 +2664,7 @@ const affiliateProducts = [
         "source": "Slickdeals Fashion",
         "price": "$23",
         "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/108234b53_generated_image.png",
+        "image": "https://m.media-amazon.com/images/I/91+DGd-h2GL._AC_SL3840_.jpg",
         "link": "https://www.costco.com/p/-/spyder...lor%3Agray?ref=money_maker_2026",
         "badge": "NEW"
     },
@@ -2752,7 +2730,7 @@ const affiliateProducts = [
         "source": "Slickdeals Home",
         "price": "$15",
         "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
+        "image": "https://m.media-amazon.com/images/I/81kJi3x893L.jpg",
         "link": "https://www.amazon.com/dp/B09YHTQ?tag=teknestorg420-20",
         "badge": "NEW"
     },
@@ -2955,17 +2933,6 @@ const affiliateProducts = [
         "badge": "SALE"
     },
     {
-        "id": 4434,
-        "title": "Extreme: Kirby Air Riders (Switch 2) $50 + Free S&H",
-        "category": "Other",
-        "source": "Slickdeals Toys",
-        "price": "$50",
-        "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
-        "link": "https://www.amazon.com/gp/product...mid=&amp;psc=1?tag=teknestorg420-20",
-        "badge": "NEW"
-    },
-    {
         "id": 5009,
         "title": "Legendary: 6-Qt Instant Pot Duo Plus 9-in-1 Electric Pressure Cooker $60 + Free S&H",
         "category": "Home & Kitchen",
@@ -3137,7 +3104,7 @@ const affiliateProducts = [
         "source": "Slickdeals Home",
         "price": "$15",
         "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
+        "image": "https://m.media-amazon.com/images/I/81kJi3x893L.jpg",
         "link": "https://www.amazon.com/dp/B09YHTQ?tag=teknestorg420-20",
         "badge": "NEW"
     },
@@ -3412,7 +3379,7 @@ const affiliateProducts = [
         "source": "Slickdeals Fashion",
         "price": "$23",
         "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/108234b53_generated_image.png",
+        "image": "https://m.media-amazon.com/images/I/91+DGd-h2GL._AC_SL3840_.jpg",
         "link": "https://www.costco.com/p/-/spyder...lor%3Agray?ref=money_maker_2026",
         "badge": "NEW"
     },
@@ -3522,7 +3489,7 @@ const affiliateProducts = [
         "source": "Slickdeals Home",
         "price": "$15",
         "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
+        "image": "https://m.media-amazon.com/images/I/81kJi3x893L.jpg",
         "link": "https://www.amazon.com/dp/B09YHTQ?tag=teknestorg420-20",
         "badge": "HOT"
     },
@@ -3852,7 +3819,7 @@ const affiliateProducts = [
         "source": "Slickdeals Home",
         "price": "$15",
         "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
+        "image": "https://m.media-amazon.com/images/I/81kJi3x893L.jpg",
         "link": "https://www.amazon.com/dp/B09YHTQ?tag=teknestorg420-20",
         "badge": "TOP PICK"
     },
@@ -4138,7 +4105,7 @@ const affiliateProducts = [
         "source": "Slickdeals Fashion",
         "price": "$23",
         "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/108234b53_generated_image.png",
+        "image": "https://m.media-amazon.com/images/I/91+DGd-h2GL._AC_SL3840_.jpg",
         "link": "https://www.costco.com/p/-/spyder...lor%3Agray?ref=money_maker_2026",
         "badge": "NEW"
     },
@@ -4292,7 +4259,7 @@ const affiliateProducts = [
         "source": "Slickdeals Home",
         "price": "$15",
         "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
+        "image": "https://m.media-amazon.com/images/I/81kJi3x893L.jpg",
         "link": "https://www.amazon.com/dp/B09YHTQ?tag=teknestorg420-20",
         "badge": "NEW"
     },
@@ -4303,7 +4270,7 @@ const affiliateProducts = [
         "source": "Slickdeals Fashion",
         "price": "$23",
         "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/108234b53_generated_image.png",
+        "image": "https://m.media-amazon.com/images/I/91+DGd-h2GL._AC_SL3840_.jpg",
         "link": "https://www.costco.com/p/-/spyder...lor%3Agray?ref=money_maker_2026",
         "badge": "VIRAL"
     },
@@ -4710,7 +4677,7 @@ const affiliateProducts = [
         "source": "Slickdeals Home",
         "price": "$15",
         "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
+        "image": "https://m.media-amazon.com/images/I/81kJi3x893L.jpg",
         "link": "https://www.amazon.com/dp/B09YHTQ?tag=teknestorg420-20",
         "badge": "NEW"
     },
@@ -4743,7 +4710,7 @@ const affiliateProducts = [
         "source": "Slickdeals Fashion",
         "price": "$23",
         "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/108234b53_generated_image.png",
+        "image": "https://m.media-amazon.com/images/I/91+DGd-h2GL._AC_SL3840_.jpg",
         "link": "https://www.costco.com/p/-/spyder...lor%3Agray?ref=money_maker_2026",
         "badge": "VIRAL"
     },
@@ -4919,7 +4886,7 @@ const affiliateProducts = [
         "source": "Slickdeals Home",
         "price": "$15",
         "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
+        "image": "https://m.media-amazon.com/images/I/81kJi3x893L.jpg",
         "link": "https://www.amazon.com/dp/B09YHTQ?tag=teknestorg420-20",
         "badge": "NEW"
     },
@@ -5304,7 +5271,7 @@ const affiliateProducts = [
         "source": "Slickdeals Home",
         "price": "$15",
         "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
+        "image": "https://m.media-amazon.com/images/I/81kJi3x893L.jpg",
         "link": "https://www.amazon.com/dp/B09YHTQ?tag=teknestorg420-20",
         "badge": "TOP PICK"
     },
@@ -5953,7 +5920,7 @@ const affiliateProducts = [
         "source": "Slickdeals Home",
         "price": "$15",
         "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
+        "image": "https://m.media-amazon.com/images/I/81kJi3x893L.jpg",
         "link": "https://www.amazon.com/dp/B09YHTQ?tag=teknestorg420-20",
         "badge": "VIRAL"
     },
@@ -6283,7 +6250,7 @@ const affiliateProducts = [
         "source": "Slickdeals Home",
         "price": "$15",
         "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
+        "image": "https://m.media-amazon.com/images/I/81kJi3x893L.jpg",
         "link": "https://www.amazon.com/dp/B09YHTQ?tag=teknestorg420-20",
         "badge": "SALE"
     },
@@ -6712,7 +6679,7 @@ const affiliateProducts = [
         "source": "Slickdeals Home",
         "price": "$15",
         "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
+        "image": "https://m.media-amazon.com/images/I/81kJi3x893L.jpg",
         "link": "https://www.amazon.com/dp/B09YHTQ?tag=teknestorg420-20",
         "badge": "SALE"
     },
@@ -6866,7 +6833,7 @@ const affiliateProducts = [
         "source": "Slickdeals Home",
         "price": "$15",
         "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
+        "image": "https://m.media-amazon.com/images/I/81kJi3x893L.jpg",
         "link": "https://www.amazon.com/dp/B09YHTQ?tag=teknestorg420-20",
         "badge": "NEW"
     },
@@ -6967,6 +6934,347 @@ const affiliateProducts = [
         "originalPrice": "---",
         "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/db76a2f0d_generated_image.png",
         "link": "https://www.amazon.com/dp/B0BKL4BVLG?tag=teknestorg420-20",
+        "badge": "NEW"
+    },
+    {
+        "id": 6943,
+        "title": "Brutal: 2-Pk 2.2-Lb Lavazza Espresso Whole Bean Coffee (Medium Roast) $23.95 w/ S&S + Free S&H",
+        "category": "Food & Grocery",
+        "source": "FatWallet",
+        "price": "$23.95",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/d32f1a159_generated_image.png",
+        "link": "https://www.amazon.com/dp/B078TN99F9?ref&tag=teknestorg420-20",
+        "badge": "NEW"
+    },
+    {
+        "id": 9783,
+        "title": "Extreme: 2-lb Amazon Grocery All Purpose Flour $0.95 w/ S&S",
+        "category": "Food & Grocery",
+        "source": "Slickdeals Food",
+        "price": "$0.95",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/d32f1a159_generated_image.png",
+        "link": "https://www.amazon.com/Amazon-Bra..._puis?th=1&tag=teknestorg420-20",
+        "badge": "NEW"
+    },
+    {
+        "id": 6918,
+        "title": "Premium: Costco Members: Men's 32 Degrees Battery-Powered Heated Jacket (various sizes) $55 + Free S&H",
+        "category": "Fashion",
+        "source": "Slickdeals Fashion",
+        "price": "$55",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/108234b53_generated_image.png",
+        "link": "https://www.costco.com/p/-/32-deg...4000428350?ref=money_maker_2026",
+        "badge": "TOP PICK"
+    },
+    {
+        "id": 6712,
+        "title": "Premium: 16-Oz Amazon Grocery Deluxe Roasted & Salted Mixed Nuts $5.70 w/ S&S",
+        "category": "Food & Grocery",
+        "source": "Slickdeals Food",
+        "price": "$5.70",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/d32f1a159_generated_image.png",
+        "link": "https://www.amazon.com/Amazon-Gro..._puis?th=1&tag=teknestorg420-20",
+        "badge": "VIRAL"
+    },
+    {
+        "id": 4488,
+        "title": "Unbeatable: New: Ridge Wallet - Stonewashed Titanium $69.00",
+        "category": "Other",
+        "source": "Ridge Gear",
+        "price": "$69.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0613/6213/files/auwti101128-1-Stonewashed-Titanium-frontinjector-1500.jpg?v=1795586174",
+        "link": "https://www.ridge.com/products/stonewashed-titanium-auwti101128?ref=moment_partner_2026",
+        "badge": "NEW"
+    },
+    {
+        "id": 2018,
+        "title": "Exclusive: New: Ridge Wallet - Rodeo Red $95.00",
+        "category": "Other",
+        "source": "Ridge Gear",
+        "price": "$95.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0613/6213/files/Rodeo-Red-Wallet-THUMBNAIL.jpg?v=1758796361",
+        "link": "https://www.ridge.com/products/rodeo-red?ref=moment_partner_2026",
+        "badge": "NEW"
+    },
+    {
+        "id": 4434,
+        "title": "Extreme: New: Ridge Wallet - Forged Carbon $69.00",
+        "category": "Other",
+        "source": "Ridge Gear",
+        "price": "$69.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0613/6213/files/forged-carbon-thumbnail-444_60b70497-c5cb-4dc5-8390-933307511ae5.jpg?v=1795585771",
+        "link": "https://www.ridge.com/products/forged-carbon-444?ref=moment_partner_2026",
+        "badge": "SALE"
+    },
+    {
+        "id": 9526,
+        "title": "Exclusive: Prime Members: 808-Pc LEGO Creator 3 in 1 Cozy House Building Set $42 + Free S&H",
+        "category": "Toys & Fun",
+        "source": "Slickdeals Home",
+        "price": "$42",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/ac0310018_generated_image.png",
+        "link": "https://www.amazon.com/dp/B0BLJ6CCXZ?tag=teknestorg420-20",
+        "badge": "TOP PICK"
+    },
+    {
+        "id": 7395,
+        "title": "Elite: Cyberpunk 2077: Ultimate Edition (Nintendo Switch 2) $54 + Free S&H",
+        "category": "Tech",
+        "source": "FatWallet",
+        "price": "$54",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/9bd0fb41b_generated_image.png",
+        "link": "https://www.amazon.com/gp/product...smid=&amp;th=1?tag=teknestorg420-20",
+        "badge": "SALE"
+    },
+    {
+        "id": 6293,
+        "title": "Premium: New: Analog Card Bar - Essentials Kit (Walnut) $89.00",
+        "category": "Other",
+        "source": "Ugmonk",
+        "price": "$89.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0167/4484/files/essentials-walnut.jpg?v=1794588527",
+        "link": "https://ugmonk.com/products/analog-card-bar-essentials-kit-walnut?ref=moment_partner_2026",
+        "badge": "BEST SELLER"
+    },
+    {
+        "id": 6312,
+        "title": "Savage: New: MW50+ $299.00",
+        "category": "Other",
+        "source": "Master & Dynamic",
+        "price": "$299.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0404/1101/files/MW50_S2_Hero-On-Ear_1200x1200_V2.png?v=1763056954",
+        "link": "https://www.masterdynamic.com/products/mw50-wireless-on-and-over-ear-headphones?ref=moment_partner_2026",
+        "badge": "NEW"
+    },
+    {
+        "id": 5794,
+        "title": "Premium: New: Ridge Wallet - Stars & Stripes $69.00",
+        "category": "Other",
+        "source": "Ridge Gear",
+        "price": "$69.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0613/6213/files/StarsStripes-Wallet-THUMBNAIL.jpg?v=1782485905",
+        "link": "https://www.ridge.com/products/ridge-wallet-stars-stripes?ref=moment_partner_2026",
+        "badge": "NEW"
+    },
+    {
+        "id": 5859,
+        "title": "Viral: Sennheiser HD 600 Open-Back Dynamic Wired Headphones $244.95 + Free S&H",
+        "category": "Other",
+        "source": "Slickdeals",
+        "price": "$244.95",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
+        "link": "https://www.amazon.com/dp/B00004SY4H?tag=teknestorg420-20",
+        "badge": "TOP PICK"
+    },
+    {
+        "id": 4330,
+        "title": "Unbeatable: New: MH40 Wired $299.00",
+        "category": "Tech",
+        "source": "Master & Dynamic",
+        "price": "$299.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0404/1101/files/MH40G1_Hero_1200x1200_V2.png?v=1763576920",
+        "link": "https://www.masterdynamic.com/products/mh40-over-ear-headphones?ref=moment_partner_2026",
+        "badge": "TOP PICK"
+    },
+    {
+        "id": 1143,
+        "title": "Must-Have: 22-Ct Starbucks Holiday Blend Medium Roast K-Cup Coffee Pods 2 for $19 ",
+        "category": "Food & Grocery",
+        "source": "Slickdeals Food",
+        "price": "$19",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/d32f1a159_generated_image.png",
+        "link": "https://www.amazon.com/dp/B0G4547?tag=teknestorg420-20",
+        "badge": "NEW"
+    },
+    {
+        "id": 9699,
+        "title": "Legendary: New: MW75 TUMI $750.00",
+        "category": "Other",
+        "source": "Master & Dynamic",
+        "price": "$750.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0404/1101/files/MW75B_TUMI_800x800_Hero.png?v=1769444695",
+        "link": "https://www.masterdynamic.com/products/mw75-tumi?ref=moment_partner_2026",
+        "badge": "VIRAL"
+    },
+    {
+        "id": 3722,
+        "title": "Legendary: OXO Good Grips Pizza Wheel Cutter w/ 4\" Blade $9 ",
+        "category": "Other",
+        "source": "Slickdeals Food",
+        "price": "$9",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
+        "link": "https://www.amazon.com/dp/B09BVZSCK5?tag=teknestorg420-20",
+        "badge": "SALE"
+    },
+    {
+        "id": 2958,
+        "title": "Unbeatable: Apple MacBook Pro Laptop: M5 Max, 16.3\" OLED Multi-Touch, 36GB RAM, 2TB SSD $3799 + Free S&H",
+        "category": "Tech",
+        "source": "Slickdeals",
+        "price": "$3799",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/634adaf28_generated_image.png",
+        "link": "https://www.walmart.com/ip/Apple-...1296511590?ref=money_maker_2026",
+        "badge": "NEW"
+    },
+    {
+        "id": 9187,
+        "title": "Unbeatable: New: The Ultimate Analog Bundle (Black) $279.00",
+        "category": "Other",
+        "source": "Ugmonk",
+        "price": "$279.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0167/4484/files/ultimate-bundle-2-red-banner.jpg?v=1794787071",
+        "link": "https://ugmonk.com/products/the-ultimate-analog-black-friday-bundle?ref=moment_partner_2026",
+        "badge": "TOP PICK"
+    },
+    {
+        "id": 2496,
+        "title": "Exclusive: Select Home Depot Stores: 2-Pack Gearwrench OBD2 Bluetooth Diagnostic Tester $28 (Pricing/Availability Will Vary)",
+        "category": "Tech",
+        "source": "Slickdeals Temu",
+        "price": "$28",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/3eb0f4921_generated_image.png",
+        "link": "https://www.amazon.com/dp/B085TG89H4?tag=teknestorg420-20",
+        "badge": "TOP PICK"
+    },
+    {
+        "id": 2813,
+        "title": "Extreme: New: MH40 APPLIED ART FORMS $399.00",
+        "category": "Tech",
+        "source": "Master & Dynamic",
+        "price": "$399.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0404/1101/files/MH40W2-AAF1_PDP_1350x1350_Hero.png?v=1761926777",
+        "link": "https://www.masterdynamic.com/products/mh40-applied-art-forms?ref=moment_partner_2026",
+        "badge": "NEW"
+    },
+    {
+        "id": 6088,
+        "title": "Must-Have: Lenovo IdeaPad Slim 3 Laptop: Ryzen 7 170, 15.3\" 1200p IPS Touch, 16GB DDR5, 512GB $579 + Free S&H",
+        "category": "Tech",
+        "source": "Slickdeals",
+        "price": "$579",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/634adaf28_generated_image.png",
+        "link": "https://www.walmart.com/ip/Lenovo...0305504014?ref=money_maker_2026",
+        "badge": "NEW"
+    },
+    {
+        "id": 2973,
+        "title": "Must-Have: New: MW09 TUMI $450.00",
+        "category": "Other",
+        "source": "Master & Dynamic",
+        "price": "$450.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0404/1101/files/MW09B_TUMI-PDP_1350x1350_case.png?v=1734540611",
+        "link": "https://www.masterdynamic.com/products/mw09-tumi?ref=moment_partner_2026",
+        "badge": "NEW"
+    },
+    {
+        "id": 1065,
+        "title": "Must-Have: New: Layflat Notebook Bundle (Series 3 - Set of 3) $45.00",
+        "category": "Home & Kitchen",
+        "source": "Ugmonk",
+        "price": "$45.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0167/4484/files/notebooks-series-3-set.jpg?v=1794860786",
+        "link": "https://ugmonk.com/products/layflat-notebook-bundle-series-3-set-of-3?ref=moment_partner_2026",
+        "badge": "VIRAL"
+    },
+    {
+        "id": 8193,
+        "title": "Premium: New: The Ultimate Analog Bundle (Silver) $279.00",
+        "category": "Other",
+        "source": "Ugmonk",
+        "price": "$279.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0167/4484/files/ultimate-bundle-silver-banner.jpg?v=1794787465",
+        "link": "https://ugmonk.com/products/the-ultimate-analog-bundle-silver?ref=moment_partner_2026",
+        "badge": "HOT"
+    },
+    {
+        "id": 9550,
+        "title": "Elite: 50-Pack Homexcel Microfiber Cleaning Cloth (12.5 x 12.5\", Multicolor) $15 ",
+        "category": "Other",
+        "source": "Slickdeals Home",
+        "price": "$15",
+        "originalPrice": "---",
+        "image": "https://m.media-amazon.com/images/I/81kJi3x893L.jpg",
+        "link": "https://www.amazon.com/dp/B09YHTQ?tag=teknestorg420-20",
+        "badge": "NEW"
+    },
+    {
+        "id": 2830,
+        "title": "Exclusive: New: Analog Card Bar - Pro Kit (Walnut) $139.00",
+        "category": "Other",
+        "source": "Ugmonk",
+        "price": "$139.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0167/4484/files/walnut-pro-kit.jpg?v=1794497084",
+        "link": "https://ugmonk.com/products/analog-card-bar-pro-kit-walnut?ref=moment_partner_2026",
+        "badge": "NEW"
+    },
+    {
+        "id": 3615,
+        "title": "Must-Have: OXO Brew 12-Oz Conical Burr Electric Coffee Bean Grinder (Silver) $70.10 + Free S&H",
+        "category": "Home & Kitchen",
+        "source": "Slickdeals Food",
+        "price": "$70.10",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/db76a2f0d_generated_image.png",
+        "link": "https://www.amazon.com/dp/B0BKL4BVLG?tag=teknestorg420-20",
+        "badge": "VIRAL"
+    },
+    {
+        "id": 4038,
+        "title": "Savage: Ozark Trail 11-Person 14'x14' Family Camping Cabin Tent w/ Private Room & Awning $119 + Free S&H",
+        "category": "Other",
+        "source": "Slickdeals",
+        "price": "$119",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
+        "link": "https://www.walmart.com/ip/Ozark-...s/54644006?ref=money_maker_2026",
+        "badge": "TOP PICK"
+    },
+    {
+        "id": 4775,
+        "title": "Savage: 10' LISEN 240W Silicone USB-C Fast Charging Cable (Grey) $10 ",
+        "category": "Tech",
+        "source": "Slickdeals Food",
+        "price": "$10",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/634adaf28_generated_image.png",
+        "link": "https://www.amazon.com/dp/B0F5QPFLRM?lv=&tag=teknestorg420-20",
+        "badge": "NEW"
+    },
+    {
+        "id": 1270,
+        "title": "Savage: 3-Piece 16-oz  Chemical Guys Leather & Interior Care Bundle $24 ",
+        "category": "Other",
+        "source": "Slickdeals Fashion",
+        "price": "$24",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
+        "link": "https://www.amazon.com/dp/B0CVQXF2HJ?tag=teknestorg420-20",
         "badge": "NEW"
     }
 ];
