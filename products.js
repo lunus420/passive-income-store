@@ -1492,17 +1492,6 @@ const affiliateProducts = [
         "badge": "BEST SELLER"
     },
     {
-        "id": 5062,
-        "title": "Unbeatable: New: Utility Tote Bundle - Set of 3 $75.00",
-        "category": "Other",
-        "source": "Ugmonk",
-        "price": "$75.00",
-        "originalPrice": "---",
-        "image": "https://cdn.shopify.com/s/files/1/0167/4484/files/tote-bundle.jpg?v=1793118020",
-        "link": "https://ugmonk.com/products/ugmonk-utility-tote-bundle-set-of-3?ref=moment_partner_2026",
-        "badge": "TOP PICK"
-    },
-    {
         "id": 5675,
         "title": "Savage: 16-Oz Amazon Grocery Honey Roasted Peanuts $1.60 ",
         "category": "Food & Grocery",
@@ -4726,17 +4715,6 @@ const affiliateProducts = [
         "badge": "NEW"
     },
     {
-        "id": 1401,
-        "title": "Savage: New: Analog Card Bar - Pro Kit (Walnut) $139.00",
-        "category": "Other",
-        "source": "Ugmonk",
-        "price": "$139.00",
-        "originalPrice": "---",
-        "image": "https://cdn.shopify.com/s/files/1/0167/4484/files/walnut-pro-kit.jpg?v=1794497084",
-        "link": "https://ugmonk.com/products/analog-card-bar-pro-kit-walnut?ref=moment_partner_2026",
-        "badge": "NEW"
-    },
-    {
         "id": 7915,
         "title": "Must-Have: Spend $100+ on Select Purina Cat or Dog Products, Get $35 Amazon Credit + Free S&H",
         "category": "Other",
@@ -6849,17 +6827,6 @@ const affiliateProducts = [
         "badge": "TOP PICK"
     },
     {
-        "id": 5691,
-        "title": "Epic: 3-Piece 16-oz  Chemical Guys Leather & Interior Care Bundle $24 ",
-        "category": "Other",
-        "source": "Slickdeals Fashion",
-        "price": "$24",
-        "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
-        "link": "https://www.amazon.com/dp/B0CVQXF2HJ?tag=teknestorg420-20",
-        "badge": "HOT"
-    },
-    {
         "id": 6937,
         "title": "Epic: New: MH40 Wired $299.00",
         "category": "Tech",
@@ -7630,17 +7597,6 @@ const affiliateProducts = [
         "badge": "HOT"
     },
     {
-        "id": 7742,
-        "title": "Unbeatable: Select Home Depot Stores: 2-Pack Gearwrench OBD2 Bluetooth Diagnostic Tester $28 (Pricing/Availability Will Vary)",
-        "category": "Tech",
-        "source": "Slickdeals Temu",
-        "price": "$28",
-        "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/3eb0f4921_generated_image.png",
-        "link": "https://www.amazon.com/dp/B085TG89H4?tag=teknestorg420-20",
-        "badge": "NEW"
-    },
-    {
         "id": 5539,
         "title": "Elite: 3-Piece 16-oz  Chemical Guys Leather & Interior Care Bundle $24 ",
         "category": "Other",
@@ -7980,6 +7936,259 @@ const affiliateProducts = [
         "image": "https://cdn.shopify.com/s/files/1/0613/6213/files/auwti101128-1-Stonewashed-Titanium-frontinjector-1500.jpg?v=1795586174",
         "link": "https://www.ridge.com/products/stonewashed-titanium-auwti101128?ref=moment_partner_2026",
         "badge": "NEW"
+    },
+    {
+        "id": 6063,
+        "title": "Elite: Prime Members: 808-Pc LEGO Creator 3 in 1 Cozy House Building Set $42 + Free S&H",
+        "category": "Toys & Fun",
+        "source": "Slickdeals Home",
+        "price": "$42",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/ac0310018_generated_image.png",
+        "link": "https://www.amazon.com/dp/B0BLJ6CCXZ?tag=teknestorg420-20",
+        "badge": "NEW"
+    },
+    {
+        "id": 5379,
+        "title": "Must-Have: New: Ridge Wallet - Forged Carbon $69.00",
+        "category": "Other",
+        "source": "Ridge Gear",
+        "price": "$69.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0613/6213/files/forged-carbon-thumbnail-444_60b70497-c5cb-4dc5-8390-933307511ae5.jpg?v=1795585771",
+        "link": "https://www.ridge.com/products/forged-carbon-444?ref=moment_partner_2026",
+        "badge": "BEST SELLER"
+    },
+    {
+        "id": 6750,
+        "title": "Viral: New: Ridge Wallet - Stonewashed Titanium $69.00",
+        "category": "Other",
+        "source": "Ridge Gear",
+        "price": "$69.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0613/6213/files/auwti101128-1-Stonewashed-Titanium-frontinjector-1500.jpg?v=1795586174",
+        "link": "https://www.ridge.com/products/stonewashed-titanium-auwti101128?ref=moment_partner_2026",
+        "badge": "NEW"
+    },
+    {
+        "id": 5148,
+        "title": "Exclusive: New: Analog Card Bar - Pro Kit (Walnut) $139.00",
+        "category": "Other",
+        "source": "Ugmonk",
+        "price": "$139.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0167/4484/files/walnut-pro-kit.jpg?v=1794497084",
+        "link": "https://ugmonk.com/products/analog-card-bar-pro-kit-walnut?ref=moment_partner_2026",
+        "badge": "BEST SELLER"
+    },
+    {
+        "id": 7742,
+        "title": "Premium: New: Analog Card Bar - Essentials Kit (Walnut) $89.00",
+        "category": "Other",
+        "source": "Ugmonk",
+        "price": "$89.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0167/4484/files/essentials-walnut.jpg?v=1794588527",
+        "link": "https://ugmonk.com/products/analog-card-bar-essentials-kit-walnut?ref=moment_partner_2026",
+        "badge": "BEST SELLER"
+    },
+    {
+        "id": 5691,
+        "title": "Unbeatable: Select Home Depot Stores: 2-Pack Gearwrench OBD2 Bluetooth Diagnostic Tester $28 (Pricing/Availability Will Vary)",
+        "category": "Tech",
+        "source": "Slickdeals Temu",
+        "price": "$28",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/3eb0f4921_generated_image.png",
+        "link": "https://www.amazon.com/dp/B085TG89H4?tag=teknestorg420-20",
+        "badge": "NEW"
+    },
+    {
+        "id": 9126,
+        "title": "Must-Have: 50-Pack Homexcel Microfiber Cleaning Cloth (12.5 x 12.5\", Multicolor) $15 ",
+        "category": "Other",
+        "source": "Slickdeals Home",
+        "price": "$15",
+        "originalPrice": "---",
+        "image": "https://m.media-amazon.com/images/I/81kJi3x893L.jpg",
+        "link": "https://www.amazon.com/dp/B09YHTQ?tag=teknestorg420-20",
+        "badge": "VIRAL"
+    },
+    {
+        "id": 1521,
+        "title": "Legendary: Costco Members: Men's 32 Degrees Battery-Powered Heated Jacket (various sizes) $55 + Free S&H",
+        "category": "Fashion",
+        "source": "Slickdeals Fashion",
+        "price": "$55",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/108234b53_generated_image.png",
+        "link": "https://www.costco.com/p/-/32-deg...4000428350?ref=money_maker_2026",
+        "badge": "NEW"
+    },
+    {
+        "id": 1401,
+        "title": "Epic: Select Walmart Stores: 6-Oz. Great Value French Fried Onions Salad Topping $1 & More",
+        "category": "Other",
+        "source": "Slickdeals",
+        "price": "$1",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
+        "link": "https://www.walmart.com/ip/Great-...g/12444455?ref=money_maker_2026",
+        "badge": "TOP PICK"
+    },
+    {
+        "id": 5062,
+        "title": "Exclusive: New: MW09 TUMI $450.00",
+        "category": "Other",
+        "source": "Master & Dynamic",
+        "price": "$450.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0404/1101/files/MW09B_TUMI-PDP_1350x1350_case.png?v=1734540611",
+        "link": "https://www.masterdynamic.com/products/mw09-tumi?ref=moment_partner_2026",
+        "badge": "NEW"
+    },
+    {
+        "id": 6936,
+        "title": "Insane: New: Ridge Wallet - Rodeo Red $95.00",
+        "category": "Other",
+        "source": "Ridge Gear",
+        "price": "$95.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0613/6213/files/Rodeo-Red-Wallet-THUMBNAIL.jpg?v=1758796361",
+        "link": "https://www.ridge.com/products/rodeo-red?ref=moment_partner_2026",
+        "badge": "NEW"
+    },
+    {
+        "id": 4476,
+        "title": "Premium: New: MH40 Wired $299.00",
+        "category": "Tech",
+        "source": "Master & Dynamic",
+        "price": "$299.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0404/1101/files/MH40G1_Hero_1200x1200_V2.png?v=1763576920",
+        "link": "https://www.masterdynamic.com/products/mh40-over-ear-headphones?ref=moment_partner_2026",
+        "badge": "BEST SELLER"
+    },
+    {
+        "id": 4241,
+        "title": "Epic: New: The Ultimate Analog Bundle (Black) $279.00",
+        "category": "Other",
+        "source": "Ugmonk",
+        "price": "$279.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0167/4484/files/ultimate-bundle-2-red-banner.jpg?v=1794787071",
+        "link": "https://ugmonk.com/products/the-ultimate-analog-black-friday-bundle?ref=moment_partner_2026",
+        "badge": "SALE"
+    },
+    {
+        "id": 4388,
+        "title": "Insane: 14-Oz Gold Bond Cherry Crush Hydrating Gel Cream Body Lotion $4.75 w/ S&S",
+        "category": "Beauty & Health",
+        "source": "FatWallet",
+        "price": "$4.75",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/33a9ef1d5_generated_image.png",
+        "link": "https://www.amazon.com/dp/B0GY61ZPM2?tag=teknestorg420-20",
+        "badge": "TOP PICK"
+    },
+    {
+        "id": 2856,
+        "title": "Unbeatable: 94-Key wegear Pastel Wireless Tri-Mode Keyboard w/ Media Knob (3 Colors) $13 ",
+        "category": "Tech",
+        "source": "FatWallet",
+        "price": "$13",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/634adaf28_generated_image.png",
+        "link": "https://www.amazon.com/dp/B0FN7N2?tag=teknestorg420-20",
+        "badge": "NEW"
+    },
+    {
+        "id": 5995,
+        "title": "Unbeatable: New: MW75 TUMI $750.00",
+        "category": "Other",
+        "source": "Master & Dynamic",
+        "price": "$750.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0404/1101/files/MW75B_TUMI_800x800_Hero.png?v=1769444695",
+        "link": "https://www.masterdynamic.com/products/mw75-tumi?ref=moment_partner_2026",
+        "badge": "BEST SELLER"
+    },
+    {
+        "id": 6127,
+        "title": "Elite: New: MW50+ $299.00",
+        "category": "Other",
+        "source": "Master & Dynamic",
+        "price": "$299.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0404/1101/files/MW50_S2_Hero-On-Ear_1200x1200_V2.png?v=1763056954",
+        "link": "https://www.masterdynamic.com/products/mw50-wireless-on-and-over-ear-headphones?ref=moment_partner_2026",
+        "badge": "NEW"
+    },
+    {
+        "id": 1713,
+        "title": "Unbeatable: Best Buy Open Box: ROG Xbox Ally X: Ryzen AI Z2 Extreme, 7\" FHD 120Hz, 24GB, 1TB from $780 + Free Pickup",
+        "category": "Tech",
+        "source": "Slickdeals Toys",
+        "price": "$780",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/9bd0fb41b_generated_image.png",
+        "link": "https://www.bestbuy.com/product/r...=excellent?ref=money_maker_2026",
+        "badge": "VIRAL"
+    },
+    {
+        "id": 5237,
+        "title": "Elite: New: Ridge Wallet - Stars & Stripes $69.00",
+        "category": "Other",
+        "source": "Ridge Gear",
+        "price": "$69.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0613/6213/files/StarsStripes-Wallet-THUMBNAIL.jpg?v=1782485905",
+        "link": "https://www.ridge.com/products/ridge-wallet-stars-stripes?ref=moment_partner_2026",
+        "badge": "BEST SELLER"
+    },
+    {
+        "id": 7254,
+        "title": "Viral: 3-Piece 16-oz  Chemical Guys Leather & Interior Care Bundle $24 ",
+        "category": "Other",
+        "source": "Slickdeals Fashion",
+        "price": "$24",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
+        "link": "https://www.amazon.com/dp/B0CVQXF2HJ?tag=teknestorg420-20",
+        "badge": "NEW"
+    },
+    {
+        "id": 8118,
+        "title": "Insane: New: MH40 APPLIED ART FORMS $399.00",
+        "category": "Tech",
+        "source": "Master & Dynamic",
+        "price": "$399.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0404/1101/files/MH40W2-AAF1_PDP_1350x1350_Hero.png?v=1761926777",
+        "link": "https://www.masterdynamic.com/products/mh40-applied-art-forms?ref=moment_partner_2026",
+        "badge": "SALE"
+    },
+    {
+        "id": 8376,
+        "title": "Savage: New: Layflat Notebook Bundle (Series 3 - Set of 3) $45.00",
+        "category": "Home & Kitchen",
+        "source": "Ugmonk",
+        "price": "$45.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0167/4484/files/notebooks-series-3-set.jpg?v=1794860786",
+        "link": "https://ugmonk.com/products/layflat-notebook-bundle-series-3-set-of-3?ref=moment_partner_2026",
+        "badge": "TOP PICK"
+    },
+    {
+        "id": 2209,
+        "title": "Brutal: New: The Ultimate Analog Bundle (Silver) $279.00",
+        "category": "Other",
+        "source": "Ugmonk",
+        "price": "$279.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0167/4484/files/ultimate-bundle-silver-banner.jpg?v=1794787465",
+        "link": "https://ugmonk.com/products/the-ultimate-analog-bundle-silver?ref=moment_partner_2026",
+        "badge": "TOP PICK"
     }
 ];
 
