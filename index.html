@@ -158,6 +158,13 @@
                 <button class="filter-btn" onclick="filterProducts('Beauty')">Beauty</button>
                 <button class="filter-btn" onclick="filterProducts('Food')">Food</button>
                 <button class="filter-btn" onclick="filterProducts('Toys & Fun')">Toys & Fun</button>
+                <button class="filter-btn" onclick="filterProducts('Other')">Other</button>
+            </div>
+
+            <div class="search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" id="deal-search" placeholder="Search deals — try 'headphones', 'TV', 'laptop'..." oninput="searchProducts(this.value)" autocomplete="off">
+                <button class="search-clear" id="search-clear" onclick="clearSearch()" style="display:none;" aria-label="Clear search">&times;</button>
             </div>
 
             <div class="grid" id="affiliate-grid">

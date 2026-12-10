@@ -132,12 +132,50 @@ function renderDigitalProducts(filter = 'All') {
     });
 }
 
-function renderAffiliateProducts(category = 'All') {
+// Category tabs -> real categories used in the daily deal feed.
+// The bot files deals under "Tech", "Food & Grocery", "Home & Kitchen",
+// "Beauty & Health", etc., so each tab label maps to those names.
+// (Before this map the filter did an exact match, so "Electronics"
+// showed exactly 1 deal and "Beauty"/"Food"/"Home" showed 0.)
+const CATEGORY_MAP = {
+    'Electronics': ['Tech', 'Electronics', 'Smart Home'],
+    'Home': ['Home & Kitchen'],
+    'Fashion': ['Fashion'],
+    'Beauty': ['Beauty & Health'],
+    'Food': ['Food & Grocery'],
+    'Toys & Fun': ['Toys & Fun'],
+    'Other': ['Other']
+};
+let activeCategory = 'All';
+let searchQuery = '';
+
+function getFilteredAffiliateProducts() {
+    let list = affiliateProducts;
+    const cats = CATEGORY_MAP[activeCategory];
+    if (cats) {
+        list = list.filter(p => cats.includes(p.category));
+    }
+    const q = (searchQuery || '').trim().toLowerCase();
+    if (q) {
+        list = list.filter(p => ((p.title || '') + ' ' + (p.source || '') + ' ' + (p.category || '')).toLowerCase().includes(q));
+    }
+    return list;
+}
+
+function renderAffiliateProducts() {
     affiliateGrid.innerHTML = '';
 
-    const filteredProducts = category === 'All'
-        ? affiliateProducts
-        : affiliateProducts.filter(p => p.category === category);
+    const filteredProducts = getFilteredAffiliateProducts();
+
+    if (filteredProducts.length === 0) {
+        affiliateGrid.innerHTML = '<div class="no-results glass-panel"><h3>No deals found</h3><p>Try a different search word or category.</p></div>';
+        window._remainingProducts = [];
+        const loadMoreWrap = document.getElementById('load-more-wrap');
+        if (loadMoreWrap) {
+            loadMoreWrap.style.display = 'none';
+        }
+        return;
+    }
 
     // Show first 12, then load more
     const visibleCount = 12;
@@ -218,6 +256,7 @@ window.loadMore = () => {
 
 // Filter Function
 window.filterProducts = (category) => {
+    activeCategory = category;
     document.querySelectorAll('.filter-btn').forEach(btn => {
         if (btn.innerText === category) {
             btn.classList.add('active');
@@ -225,7 +264,26 @@ window.filterProducts = (category) => {
             btn.classList.remove('active');
         }
     });
-    renderAffiliateProducts(category);
+    renderAffiliateProducts();
+};
+
+// Live search over the deals grid (title, store, category).
+// Works together with whichever category tab is active.
+window.searchProducts = (query) => {
+    searchQuery = query || '';
+    const clearBtn = document.getElementById('search-clear');
+    if (clearBtn) clearBtn.style.display = searchQuery.trim() ? 'block' : 'none';
+    renderAffiliateProducts();
+};
+
+window.clearSearch = () => {
+    searchQuery = '';
+    const input = document.getElementById('deal-search');
+    if (input) input.value = '';
+    const clearBtn = document.getElementById('search-clear');
+    if (clearBtn) clearBtn.style.display = 'none';
+    renderAffiliateProducts();
+    if (input) input.focus();
 };
 
 // Cart Functions

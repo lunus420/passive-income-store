@@ -83,6 +83,39 @@ const digitalProducts = [
 ];
 
 const affiliateProducts = [
+{
+    "id": 90001,
+    "title": "Team Group 16GB microSDHC UHS-I Class 10 Memory Card with Adapter \u2014 $5.99 (was $12.99)",
+    "category": "Tech",
+    "source": "Newegg",
+    "price": "$5.99",
+    "originalPrice": "$12.99",
+    "image": "https://c1.neweggimages.com/productimage/nb640/20-985-060-01.jpg",
+    "link": "https://www.newegg.com/team-group-16gb-microsdhc-uhs-i-u1-class-10/p/N82E16820985060",
+    "badge": "BEST SELLER"
+},
+{
+    "id": 90002,
+    "title": "Delkin SELECT 16GB microSDHC V10 Memory Card with Adapter \u2014 $6.99 + Free Shipping",
+    "category": "Tech",
+    "source": "Guitar Center",
+    "price": "$6.99",
+    "originalPrice": "$6.99",
+    "image": "https://media.guitarcenter.com/is/image/MMGS7/L21507000002000-00-600x600.jpg",
+    "link": "https://www.guitarcenter.com/Delkin/SELECT-MicroSDHC-Memory-Card-16-GB-1500000220575.gc",
+    "badge": "TOP PICK"
+},
+{
+    "id": 90003,
+    "title": "TEAMGROUP 16GB microSDHC UHS-I Class 10 Memory Card with Adapter \u2014 $9.98",
+    "category": "Tech",
+    "source": "Walmart",
+    "price": "$9.98",
+    "originalPrice": "$9.98",
+    "image": "https://i5.walmartimages.com/seo/Team-Flash-Speicherkarte-16-GB-microSDHC-UHS-I_bc3e2534-47fd-421b-9c46-148786ea5bea.50758f227bb438c2a2be51074600c995.jpeg",
+    "link": "https://www.walmart.com/ip/5005423566",
+    "badge": "NEW"
+},
     {
         "id": 11002,
         "title": "Must-Have: Blink Mini 2K+ Plug-in Indoor Security Camera (Newest Model) \u2014 $15.99 + Free Shipping",
