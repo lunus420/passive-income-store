@@ -227,17 +227,6 @@ const affiliateProducts = [
         "badge": "HOT"
     },
     {
-        "id": 2123,
-        "title": "Elite: New: Ridge Wallet for MagSafe + Power Bank + KeyCase - Forged Ember $235.00",
-        "category": "Tech",
-        "source": "Ridge Gear",
-        "price": "$235.00",
-        "originalPrice": "---",
-        "image": "https://cdn.shopify.com/s/files/1/0613/6213/files/ForgedEmber-01__FM_8c412969-a60c-4b98-8e86-9a67c1789af6.webp?v=1794342997",
-        "link": "https://www.ridge.com/products/magsafe-wallet-power-bank-keycase-forged-ember?ref=moment_partner_2026",
-        "badge": "NEW"
-    },
-    {
         "id": 7666,
         "title": "Insane: Costco Members: Men's Spyder Full-Zip Sweater Jacket (various colors/sizes) $23 + Free S&H",
         "category": "Fashion",
@@ -676,17 +665,6 @@ const affiliateProducts = [
         "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
         "link": "https://www.amazon.com/dp/B001SAQ?tag=teknestorg420-20",
         "badge": "BEST SELLER"
-    },
-    {
-        "id": 4986,
-        "title": "Must-Have: Select Home Depot Stores: 2-Pack Gearwrench OBD2 Bluetooth Diagnostic Tester $28 (Pricing/Availability Will Vary)",
-        "category": "Tech",
-        "source": "Slickdeals Temu",
-        "price": "$28",
-        "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/3eb0f4921_generated_image.png",
-        "link": "https://www.amazon.com/dp/B085TG89H4?tag=teknestorg420-20",
-        "badge": "TOP PICK"
     },
     {
         "id": 6998,
@@ -1800,17 +1778,6 @@ const affiliateProducts = [
         "badge": "HOT"
     },
     {
-        "id": 7503,
-        "title": "Must-Have: DEWALT 20V MAX 8\" Battery Powered Mini Pruning Chainsaw (Tool Only) $99 + Free S&H",
-        "category": "Tech",
-        "source": "Slickdeals",
-        "price": "$99",
-        "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/634adaf28_generated_image.png",
-        "link": "https://www.homedepot.com/p/DEWAL.../322138735?ref=money_maker_2026",
-        "badge": "NEW"
-    },
-    {
         "id": 4251,
         "title": "Must-Have: 8-Ct Amazon Grocery Frosted Toaster Pastries (Blueberry) $1 w/ S&S",
         "category": "Home & Kitchen",
@@ -2821,17 +2788,6 @@ const affiliateProducts = [
         "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/db76a2f0d_generated_image.png",
         "link": "https://www.amazon.com/dp/B0014E82II?tag=teknestorg420-20",
         "badge": "BEST SELLER"
-    },
-    {
-        "id": 6965,
-        "title": "Must-Have: 20-Pk. 0.625 oz. Jack Link's Beef Jerky Multipack (Original) $13.15 w/ S&S",
-        "category": "Other",
-        "source": "Slickdeals Food",
-        "price": "$13.15",
-        "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
-        "link": "https://www.amazon.com/dp/B07JMQBPD3?tag=teknestorg420-20",
-        "badge": "NEW"
     },
     {
         "id": 6447,
@@ -4702,17 +4658,6 @@ const affiliateProducts = [
         "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/108234b53_generated_image.png",
         "link": "https://www.costco.com/p/-/32-deg...4000428350?ref=money_maker_2026",
         "badge": "NEW"
-    },
-    {
-        "id": 7915,
-        "title": "Must-Have: Spend $100+ on Select Purina Cat or Dog Products, Get $35 Amazon Credit + Free S&H",
-        "category": "Other",
-        "source": "Slickdeals Food",
-        "price": "$100",
-        "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
-        "link": "https://www.amazon.com/promotion/...CP5W?tag=teknestorg420-20",
-        "badge": "VIRAL"
     },
     {
         "id": 5614,
@@ -9608,6 +9553,413 @@ const affiliateProducts = [
         "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/3eb0f4921_generated_image.png",
         "link": "https://www.amazon.com/dp/B085TG89H4?tag=teknestorg420-20",
         "badge": "TOP PICK"
+    },
+    {
+        "id": 6982,
+        "title": "Premium: Disney 8.5\" Remix\u2019d Plush Collectibles: Pua $6.90, Winnie the Pooh $6.60 ",
+        "category": "Toys & Fun",
+        "source": "Slickdeals Toys",
+        "price": "$6.90",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/ac0310018_generated_image.png",
+        "link": "https://www.amazon.com/Disney-Sho...192&amp;sr=8-1?tag=teknestorg420-20",
+        "badge": "NEW"
+    },
+    {
+        "id": 4629,
+        "title": "Extreme: New: Ridge Wallet - Forged Carbon $69.00",
+        "category": "Other",
+        "source": "Ridge Gear",
+        "price": "$69.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0613/6213/files/forged-carbon-thumbnail-444_60b70497-c5cb-4dc5-8390-933307511ae5.jpg?v=1795585771",
+        "link": "https://www.ridge.com/products/forged-carbon-444?ref=moment_partner_2026",
+        "badge": "TOP PICK"
+    },
+    {
+        "id": 2644,
+        "title": "Must-Have: New: MW75 TUMI $750.00",
+        "category": "Other",
+        "source": "Master & Dynamic",
+        "price": "$750.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0404/1101/files/MW75B_TUMI_800x800_Hero.png?v=1769444695",
+        "link": "https://www.masterdynamic.com/products/mw75-tumi?ref=moment_partner_2026",
+        "badge": "TOP PICK"
+    },
+    {
+        "id": 1687,
+        "title": "Savage: Puyo Puyo Tetris 2S (Nintendo Switch 2, Game-Key Card) $15 ",
+        "category": "Tech",
+        "source": "Slickdeals Toys",
+        "price": "$15",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/9bd0fb41b_generated_image.png",
+        "link": "https://www.amazon.com/dp/B0F65YTY6B?tag=teknestorg420-20",
+        "badge": "VIRAL"
+    },
+    {
+        "id": 5800,
+        "title": "Exclusive: New: Layflat Notebook Bundle (Series 3 - Set of 3) $45.00",
+        "category": "Home & Kitchen",
+        "source": "Ugmonk",
+        "price": "$45.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0167/4484/files/notebooks-series-3-set.jpg?v=1794860786",
+        "link": "https://ugmonk.com/products/layflat-notebook-bundle-series-3-set-of-3?ref=moment_partner_2026",
+        "badge": "TOP PICK"
+    },
+    {
+        "id": 8585,
+        "title": "Exclusive: Metal Gear Solid: Master Collection Vol. 2 (PS5) $29.85 ",
+        "category": "Tech",
+        "source": "Slickdeals",
+        "price": "$29.85",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/634adaf28_generated_image.png",
+        "link": "https://www.amazon.com/dp/B0GMLLHCQR?th=1&tag=teknestorg420-20",
+        "badge": "NEW"
+    },
+    {
+        "id": 8926,
+        "title": "Unbeatable: New: MH40 APPLIED ART FORMS $399.00",
+        "category": "Tech",
+        "source": "Master & Dynamic",
+        "price": "$399.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0404/1101/files/MH40W2-AAF1_PDP_1350x1350_Hero.png?v=1761926777",
+        "link": "https://www.masterdynamic.com/products/mh40-applied-art-forms?ref=moment_partner_2026",
+        "badge": "TOP PICK"
+    },
+    {
+        "id": 1334,
+        "title": "Elite: Select Accts: 2-Pack 45-Ct Seventh Generation Dishwasher Detergent Packs $9.85 w/ S&S",
+        "category": "Home & Kitchen",
+        "source": "Slickdeals Food",
+        "price": "$9.85",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/db76a2f0d_generated_image.png",
+        "link": "https://www.amazon.com/dp/B01FHUJ1FC?tag=teknestorg420-20",
+        "badge": "NEW"
+    },
+    {
+        "id": 5601,
+        "title": "Brutal: BACKBONE One Mobile Gaming Controller for Android & iPhone 15/16 (XBOX, USB-C) $80 + Free S&H",
+        "category": "Tech",
+        "source": "Slickdeals Toys",
+        "price": "$80",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/9bd0fb41b_generated_image.png",
+        "link": "https://www.bestbuy.com/product/b...J3R84TZY62?ref=money_maker_2026",
+        "badge": "NEW"
+    },
+    {
+        "id": 1206,
+        "title": "Savage: New: The Ultimate Analog Bundle (Black) $279.00",
+        "category": "Other",
+        "source": "Ugmonk",
+        "price": "$279.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0167/4484/files/ultimate-bundle-2-red-banner.jpg?v=1794787071",
+        "link": "https://ugmonk.com/products/the-ultimate-analog-black-friday-bundle?ref=moment_partner_2026",
+        "badge": "SALE"
+    },
+    {
+        "id": 3854,
+        "title": "Premium: 12-Ct BIC 4-Color Original Retractable Ballpoint Pens (Assorted Ink) $4.60 w/ S&S",
+        "category": "Other",
+        "source": "FatWallet",
+        "price": "$4.60",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
+        "link": "https://www.amazon.com/dp/B01ARMUZ1E?tag=teknestorg420-20",
+        "badge": "VIRAL"
+    },
+    {
+        "id": 7102,
+        "title": "Extreme: New: MW50+ $299.00",
+        "category": "Other",
+        "source": "Master & Dynamic",
+        "price": "$299.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0404/1101/files/MW50_S2_Hero-On-Ear_1200x1200_V2.png?v=1763056954",
+        "link": "https://www.masterdynamic.com/products/mw50-wireless-on-and-over-ear-headphones?ref=moment_partner_2026",
+        "badge": "NEW"
+    },
+    {
+        "id": 2297,
+        "title": "Insane: Select Accounts: 6-Pk 43.7-Yd Oral-B Glide Deep Clean Cool Mint Dental Floss 2 for $15.05 w/ S&S",
+        "category": "Beauty & Health",
+        "source": "Slickdeals Food",
+        "price": "$15.05",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/33a9ef1d5_generated_image.png",
+        "link": "https://www.amazon.com/dp/B01KZOTTSO?tag=teknestorg420-20",
+        "badge": "NEW"
+    },
+    {
+        "id": 1052,
+        "title": "Savage: 3-Piece 16-oz  Chemical Guys Leather & Interior Care Bundle $24 ",
+        "category": "Other",
+        "source": "Slickdeals Fashion",
+        "price": "$24",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
+        "link": "https://www.amazon.com/dp/B0CVQXF2HJ?tag=teknestorg420-20",
+        "badge": "NEW"
+    },
+    {
+        "id": 2123,
+        "title": "Savage: New: Ridge Wallet - Rodeo Red $95.00",
+        "category": "Other",
+        "source": "Ridge Gear",
+        "price": "$95.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0613/6213/files/Rodeo-Red-Wallet-THUMBNAIL.jpg?v=1758796361",
+        "link": "https://www.ridge.com/products/rodeo-red?ref=moment_partner_2026",
+        "badge": "NEW"
+    },
+    {
+        "id": 8823,
+        "title": "Viral: Hyrule Warriors: Age of Imprisonment (Switch 2) $49.95 + Free S&H",
+        "category": "Other",
+        "source": "FatWallet",
+        "price": "$49.95",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
+        "link": "https://www.amazon.com/dp/B0FQY8RGQ6?tag=teknestorg420-20",
+        "badge": "NEW"
+    },
+    {
+        "id": 5483,
+        "title": "Unbeatable: New: Special Release: 2027 Maven Calendar (12 Prints - 5x7\") $44.00",
+        "category": "Other",
+        "source": "Ugmonk",
+        "price": "$44.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0167/4484/files/maven1.jpg?v=1796846136",
+        "link": "https://ugmonk.com/products/2027-maven-calendar-prints?ref=moment_partner_2026",
+        "badge": "NEW"
+    },
+    {
+        "id": 8891,
+        "title": "Exclusive: Select Accs: 20-Pk 0.9-Oz Lotus Biscoff Caramelized Biscuit XL Cookies $4.30 w/ S&S & More",
+        "category": "Food & Grocery",
+        "source": "FatWallet",
+        "price": "$4.30",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/d32f1a159_generated_image.png",
+        "link": "https://www.amazon.com/gp/product...X0DER&amp;th=1?tag=teknestorg420-20",
+        "badge": "VIRAL"
+    },
+    {
+        "id": 4121,
+        "title": "Must-Have: (Open Box Excellent) Dell XPS Touch Laptop: Intel Core 5 320, 13.4\" 3K, 16GB RAM $604 + Free S&H",
+        "category": "Tech",
+        "source": "Slickdeals",
+        "price": "$604",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/634adaf28_generated_image.png",
+        "link": "https://www.bestbuy.com/product/d...=excellent?ref=money_maker_2026",
+        "badge": "BEST SELLER"
+    },
+    {
+        "id": 3130,
+        "title": "Must-Have: 65\" Samsung S84H OLED 4K UHD 120Hz Smart TV (2026) $900 + Free S&H",
+        "category": "Tech",
+        "source": "Slickdeals",
+        "price": "$900",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/634adaf28_generated_image.png",
+        "link": "https://www.bestbuy.com/product/s...JJGRF87Q6W?ref=money_maker_2026",
+        "badge": "NEW"
+    },
+    {
+        "id": 7503,
+        "title": "Epic: Legion Go S 8\" Handheld: Ryzen Z1 Extreme, 32GB RAM, 1TB SSD, SteamOS $900 + Free S&H",
+        "category": "Tech",
+        "source": "Slickdeals Toys",
+        "price": "$900",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/634adaf28_generated_image.png",
+        "link": "https://www.bestbuy.com/product/l...ku/6619188?ref=money_maker_2026",
+        "badge": "NEW"
+    },
+    {
+        "id": 5206,
+        "title": "Insane: Costco Members: 5-Pk $20 Peet's Coffee & Tea eGift Card (Email Delivery) $75 ",
+        "category": "Food & Grocery",
+        "source": "Slickdeals Food",
+        "price": "$20",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/d32f1a159_generated_image.png",
+        "link": "https://www.costco.com/p/-/peets-.../100805657?ref=money_maker_2026",
+        "badge": "BEST SELLER"
+    },
+    {
+        "id": 3450,
+        "title": "Viral: New: MH40 Wired $299.00",
+        "category": "Tech",
+        "source": "Master & Dynamic",
+        "price": "$299.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0404/1101/files/MH40G1_Hero_1200x1200_V2.png?v=1763576920",
+        "link": "https://www.masterdynamic.com/products/mh40-over-ear-headphones?ref=moment_partner_2026",
+        "badge": "VIRAL"
+    },
+    {
+        "id": 7915,
+        "title": "Insane: New: Ridge Wallet - Stonewashed Titanium $69.00",
+        "category": "Other",
+        "source": "Ridge Gear",
+        "price": "$69.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0613/6213/files/auwti101128-1-Stonewashed-Titanium-frontinjector-1500.jpg?v=1795586174",
+        "link": "https://www.ridge.com/products/stonewashed-titanium-auwti101128?ref=moment_partner_2026",
+        "badge": "HOT"
+    },
+    {
+        "id": 5249,
+        "title": "Unbeatable: Silent Hill: Townfall Day One Edition (PS5) $29.85 + Free S&H",
+        "category": "Tech",
+        "source": "FatWallet",
+        "price": "$29.85",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/634adaf28_generated_image.png",
+        "link": "https://www.amazon.com/dp/B0GMPN17CC?tag=teknestorg420-20",
+        "badge": "NEW"
+    },
+    {
+        "id": 1627,
+        "title": "Extreme: Costco Members: Men's Spyder Full-Zip Sweater Jacket (various colors/sizes) $23 + Free S&H",
+        "category": "Fashion",
+        "source": "Slickdeals Fashion",
+        "price": "$23",
+        "originalPrice": "---",
+        "image": "https://m.media-amazon.com/images/I/91+DGd-h2GL._AC_SL3840_.jpg",
+        "link": "https://www.costco.com/p/-/spyder...lor%3Agray?ref=money_maker_2026",
+        "badge": "SALE"
+    },
+    {
+        "id": 3747,
+        "title": "Legendary: 50-Pack Homexcel Microfiber Cleaning Cloth (12.5 x 12.5\", Multicolor) $15 ",
+        "category": "Other",
+        "source": "Slickdeals Home",
+        "price": "$15",
+        "originalPrice": "---",
+        "image": "https://m.media-amazon.com/images/I/81kJi3x893L.jpg",
+        "link": "https://www.amazon.com/dp/B09YHTQ?tag=teknestorg420-20",
+        "badge": "VIRAL"
+    },
+    {
+        "id": 8845,
+        "title": "Premium: New: MW09 TUMI $450.00",
+        "category": "Other",
+        "source": "Master & Dynamic",
+        "price": "$450.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0404/1101/files/MW09B_TUMI-PDP_1350x1350_case.png?v=1734540611",
+        "link": "https://www.masterdynamic.com/products/mw09-tumi?ref=moment_partner_2026",
+        "badge": "SALE"
+    },
+    {
+        "id": 8578,
+        "title": "Must-Have: Select Walmart Stores: Final Fantasy VII Rebirth (PS5) $14.95 ",
+        "category": "Tech",
+        "source": "Slickdeals Toys",
+        "price": "$14.95",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/634adaf28_generated_image.png",
+        "link": "https://www.walmart.com/ip/502292...5D923E9190?ref=money_maker_2026",
+        "badge": "NEW"
+    },
+    {
+        "id": 6965,
+        "title": "Extreme: Astro Bot (PS5) $30 ",
+        "category": "Tech",
+        "source": "FatWallet",
+        "price": "$30",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/634adaf28_generated_image.png",
+        "link": "https://www.amazon.com/dp/B0D5SM3K4Q?tag=teknestorg420-20",
+        "badge": "SALE"
+    },
+    {
+        "id": 1845,
+        "title": "Epic: New: Analog Card Bar - Essentials Kit (Walnut) $89.00",
+        "category": "Other",
+        "source": "Ugmonk",
+        "price": "$89.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0167/4484/files/essentials-walnut.jpg?v=1794588527",
+        "link": "https://ugmonk.com/products/analog-card-bar-essentials-kit-walnut?ref=moment_partner_2026",
+        "badge": "NEW"
+    },
+    {
+        "id": 4986,
+        "title": "Brutal: Prime Members: 808-Pc LEGO Creator 3 in 1 Cozy House Building Set $42 + Free S&H",
+        "category": "Toys & Fun",
+        "source": "Slickdeals Home",
+        "price": "$42",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/ac0310018_generated_image.png",
+        "link": "https://www.amazon.com/dp/B0BLJ6CCXZ?tag=teknestorg420-20",
+        "badge": "TOP PICK"
+    },
+    {
+        "id": 1469,
+        "title": "Unbeatable: Costco Members: Men's adidas Terrex Insulated Puffer Jacket (various sizes) $35 + Free S&H",
+        "category": "Fashion",
+        "source": "Slickdeals Fashion",
+        "price": "$35",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/108234b53_generated_image.png",
+        "link": "https://www.costco.com/p/-/adidas...or%3Ablack?ref=money_maker_2026",
+        "badge": "BEST SELLER"
+    },
+    {
+        "id": 8382,
+        "title": "Extreme: New: The Ultimate Analog Bundle (Silver) $279.00",
+        "category": "Other",
+        "source": "Ugmonk",
+        "price": "$279.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0167/4484/files/ultimate-bundle-silver-banner.jpg?v=1794787465",
+        "link": "https://ugmonk.com/products/the-ultimate-analog-bundle-silver?ref=moment_partner_2026",
+        "badge": "HOT"
+    },
+    {
+        "id": 5620,
+        "title": "Savage: Amazon Essentials Men Straight-fit Jogger Pants (Various) $6 + Free S&H w/ Prime",
+        "category": "Fashion",
+        "source": "FatWallet",
+        "price": "$6",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/108234b53_generated_image.png",
+        "link": "https://sellout.woot.com/offers/a...pant-7?cjd&ref=money_maker_2026",
+        "badge": "NEW"
+    },
+    {
+        "id": 7790,
+        "title": "Brutal: Select Home Depot Stores: 2-Pack Gearwrench OBD2 Bluetooth Diagnostic Tester $28 (Pricing/Availability Will Vary)",
+        "category": "Tech",
+        "source": "Slickdeals Temu",
+        "price": "$28",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/3eb0f4921_generated_image.png",
+        "link": "https://www.amazon.com/dp/B085TG89H4?tag=teknestorg420-20",
+        "badge": "NEW"
+    },
+    {
+        "id": 3104,
+        "title": "Brutal: New: Ridge Wallet - Stars & Stripes $69.00",
+        "category": "Other",
+        "source": "Ridge Gear",
+        "price": "$69.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0613/6213/files/StarsStripes-Wallet-THUMBNAIL.jpg?v=1782485905",
+        "link": "https://www.ridge.com/products/ridge-wallet-stars-stripes?ref=moment_partner_2026",
+        "badge": "NEW"
     }
 ];
 
