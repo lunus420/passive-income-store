@@ -79,6 +79,24 @@ const digitalProducts = [
         image: "covers/fixbuddy-cover.png",
         link: "https://payhip.com/b/5CqYF",
         badge: "NEW"
+    },
+    {
+        id: 10,
+        title: "Flip Faster — 50 AI Prompts for eBay & Marketplace Sellers",
+        category: "Digital",
+        price: 9.99,
+        image: "covers/flip-faster-cover.png",
+        link: "https://payhip.com/b/X0JFj",
+        badge: "NEW"
+    },
+    {
+        id: 11,
+        title: "Tek-Nest Voice — Type It, Hear It (Local Text-to-Speech, No Subscription)",
+        category: "Digital",
+        price: 9.99,
+        image: "covers/tek-nest-voice-cover.png",
+        link: "https://payhip.com/b/EuGtU",
+        badge: "NEW"
     }
 ];
 
