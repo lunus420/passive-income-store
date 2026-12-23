@@ -133,6 +133,15 @@ const digitalProducts = [
         image: "covers/tek-nest-profile-pic-maker-cover.png",
         link: "https://payhip.com/b/UFExW",
         badge: "NEW"
+    },
+    {
+        id: 16,
+        title: "Tek-Nest Lag Killer — Ping & Jitter Tester + DNS Optimizer Guide",
+        category: "Digital",
+        price: 4.99,
+        image: "covers/tek-nest-lag-killer-cover.png",
+        link: "https://payhip.com/b/qFaQ0",
+        badge: "NEW"
     }
 ];
 
