@@ -97,6 +97,24 @@ const digitalProducts = [
         image: "covers/tek-nest-voice-cover.png",
         link: "https://payhip.com/b/EuGtU",
         badge: "NEW"
+    },
+    {
+        id: 12,
+        title: "Tek-Nest Calibration — Fix PS5 Controller Stick Drift (Android App)",
+        category: "Digital",
+        price: 4.99,
+        image: "covers/tek-nest-calibration-cover.jpg",
+        link: "https://payhip.com/b/AYBbq",
+        badge: "NEW"
+    },
+    {
+        id: 13,
+        title: "The Good Looking You — Selfie Score & Glow-Up Routine (No Subscription)",
+        category: "Digital",
+        price: 4.99,
+        image: "covers/the-good-looking-you-cover.jpg",
+        link: "https://payhip.com/b/ZF4O9",
+        badge: "NEW"
     }
 ];
 
