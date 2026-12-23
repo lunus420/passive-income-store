@@ -115,6 +115,24 @@ const digitalProducts = [
         image: "covers/the-good-looking-you-cover.jpg",
         link: "https://payhip.com/b/ZF4O9",
         badge: "NEW"
+    },
+    {
+        id: 14,
+        title: "Tek-Nest Aim Trainer — Reaction & Flick Aim Drills for FPS Players",
+        category: "Digital",
+        price: 4.99,
+        image: "covers/tek-nest-aim-trainer-cover.png",
+        link: "https://payhip.com/b/vukcx",
+        badge: "NEW"
+    },
+    {
+        id: 15,
+        title: "Tek-Nest Profile Pic Maker — Backgrounds, Frames & Glow Effects",
+        category: "Digital",
+        price: 4.99,
+        image: "covers/tek-nest-profile-pic-maker-cover.png",
+        link: "https://payhip.com/b/UFExW",
+        badge: "NEW"
     }
 ];
 
