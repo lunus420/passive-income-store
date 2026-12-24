@@ -142,6 +142,15 @@ const digitalProducts = [
         image: "covers/tek-nest-lag-killer-cover.png",
         link: "https://payhip.com/b/qFaQ0",
         badge: "NEW"
+    },
+    {
+        id: 17,
+        title: "Tek-Nest Translator — Spanish ⇄ English Text, Screenshot & Speech (Internet Required)",
+        category: "Digital",
+        price: 4.99,
+        image: "covers/tek-nest-translator-cover.png",
+        link: "https://payhip.com/b/U7mxW",
+        badge: "NEW"
     }
 ];
 
