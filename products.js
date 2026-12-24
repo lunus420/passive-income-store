@@ -154,19 +154,19 @@ const digitalProducts = [
     },
     {
         id: 18,
-        title: "Tek-Nest Depth — 4D Parallax Wallpaper Preview & Export",
+        title: "Tek-Nest So Deep 4D — 4D Parallax Wallpaper Preview & Export",
         category: "Digital",
         price: 4.99,
-        image: "covers/tek-nest-depth-cover.png",
+        image: "covers/tek-nest-so-deep-4d-cover.png",
         link: "https://payhip.com/b/qUd2E",
         badge: "NEW"
     },
     {
         id: 19,
-        title: "Tek-Nest Momiji — PS5/PS4 Remote Play Setup Companion",
+        title: "Tek-Nest NestPlay — PS5/PS4 Remote Play Setup Companion",
         category: "Digital",
         price: 4.99,
-        image: "covers/tek-nest-momiji-cover.png",
+        image: "covers/tek-nest-nestplay-cover.png",
         link: "https://payhip.com/b/VFLX7",
         badge: "NEW"
     },
@@ -186,6 +186,42 @@ const digitalProducts = [
         price: 4.99,
         image: "covers/tek-nest-lyric-glow-cover.png",
         link: "https://payhip.com/b/u94oU",
+        badge: "NEW"
+    },
+    {
+        id: 22,
+        title: "Tek-Nest Warranty Vault — Serial Sticker OCR, Warranty & Parts Tracker",
+        category: "Digital",
+        price: 4.99,
+        image: "covers/tek-nest-warranty-vault-cover.png",
+        link: "https://payhip.com/b/kAf3d",
+        badge: "NEW"
+    },
+    {
+        id: 23,
+        title: "Tek-Nest Tool Ledger — Who Has Your Tools & When They're Due Back",
+        category: "Digital",
+        price: 4.99,
+        image: "covers/tek-nest-tool-ledger-cover.png",
+        link: "https://payhip.com/b/sgZJc",
+        badge: "NEW"
+    },
+    {
+        id: 24,
+        title: "Tek-Nest Errand Batcher — Batch Errands by Time, Area & Energy",
+        category: "Digital",
+        price: 4.99,
+        image: "covers/tek-nest-errand-batcher-cover.png",
+        link: "https://payhip.com/b/I0N5h",
+        badge: "NEW"
+    },
+    {
+        id: 25,
+        title: "Tek-Nest Ghost Mode — PIN Vault, Decoy & Self-Destruct Notes",
+        category: "Digital",
+        price: 4.99,
+        image: "covers/tek-nest-ghost-mode-cover.png",
+        link: "https://payhip.com/b/GQjvm",
         badge: "NEW"
     }
 ];
