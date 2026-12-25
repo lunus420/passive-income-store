@@ -223,6 +223,51 @@ const digitalProducts = [
         image: "covers/tek-nest-ghost-mode-cover.png",
         link: "https://payhip.com/b/GQjvm",
         badge: "NEW"
+    },
+    {
+        id: 26,
+        title: "Tek-Nest Map Explorer — Turn-by-Turn Navigation, 3D Satellite & Speed-Camera Alerts (Internet Required, No Live Police Feed)",
+        category: "Digital",
+        price: 4.99,
+        image: "covers/tek-nest-map-explorer-cover.png",
+        link: "https://payhip.com/b/Nk3XE",
+        badge: "NEW"
+    },
+    {
+        id: 27,
+        title: "Tek-Nest Driving Pack — Map Explorer + Lag Killer + Errand Batcher (3 Apps, Buy 2 Get 1 Free)",
+        category: "Digital",
+        price: 9.98,
+        image: "covers/tek-nest-driving-pack-cover.png",
+        link: "https://payhip.com/b/V6Q3u",
+        badge: "BUY 2 GET 1 FREE"
+    },
+    {
+        id: 28,
+        title: "Tek-Nest Creator Pack — So Deep 4D + Profile Pic Maker + Lyric Glow (3 Apps, Buy 2 Get 1 Free)",
+        category: "Digital",
+        price: 9.98,
+        image: "covers/tek-nest-creator-pack-cover.png",
+        link: "https://payhip.com/b/QoI3p",
+        badge: "BUY 2 GET 1 FREE"
+    },
+    {
+        id: 29,
+        title: "Tek-Nest Home Pack — Warranty Vault + Tool Ledger + NestPlay (3 Apps, Buy 2 Get 1 Free)",
+        category: "Digital",
+        price: 9.98,
+        image: "covers/tek-nest-home-pack-cover.png",
+        link: "https://payhip.com/b/2tDWG",
+        badge: "BUY 2 GET 1 FREE"
+    },
+    {
+        id: 30,
+        title: "Tek-Nest Privacy Pack — Ghost Mode + SnapFade + Translator (3 Apps, Buy 2 Get 1 Free)",
+        category: "Digital",
+        price: 9.98,
+        image: "covers/tek-nest-privacy-pack-cover.png",
+        link: "https://payhip.com/b/d5whq",
+        badge: "BUY 2 GET 1 FREE"
     }
 ];
 
