@@ -226,16 +226,16 @@ const digitalProducts = [
     },
     {
         id: 26,
-        title: "Tek-Nest Map Explorer — Turn-by-Turn Navigation, 3D Satellite & Speed-Camera Alerts (Internet Required, No Live Police Feed)",
+        title: "Tek-Nest Dragon Radar — Turn-by-Turn Navigation, 3D Satellite & Speed-Camera Alerts (Internet Required, No Live Police Feed)",
         category: "Digital",
         price: 4.99,
-        image: "covers/tek-nest-map-explorer-cover.png",
+        image: "covers/tek-nest-dragon-radar-cover.png",
         link: "https://payhip.com/b/Nk3XE",
         badge: "NEW"
     },
     {
         id: 27,
-        title: "Tek-Nest Driving Pack — Map Explorer + Lag Killer + Errand Batcher (3 Apps, Buy 2 Get 1 Free)",
+        title: "Tek-Nest Driving Pack — Dragon Radar + Lag Killer + Errand Batcher (3 Apps, Buy 2 Get 1 Free)",
         category: "Digital",
         price: 9.98,
         image: "covers/tek-nest-driving-pack-cover.png",
