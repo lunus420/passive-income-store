@@ -5102,17 +5102,6 @@ const affiliateProducts = [
         "badge": "NEW"
     },
     {
-        "id": 3905,
-        "title": "Savage: New: Ridge Wallet - Stonewashed Titanium $69.00",
-        "category": "Other",
-        "source": "Ridge Gear",
-        "price": "$69.00",
-        "originalPrice": "---",
-        "image": "https://cdn.shopify.com/s/files/1/0613/6213/files/auwti101128-1-Stonewashed-Titanium-frontinjector-1500.jpg?v=1795586174",
-        "link": "https://www.ridge.com/products/stonewashed-titanium-auwti101128?ref=moment_partner_2026",
-        "badge": "NEW"
-    },
-    {
         "id": 5615,
         "title": "Legendary: 9-Pc Rubbermaid Brilliance Glass Food Storage Containers w/ Lids $50 + Free S&H",
         "category": "Other",
@@ -6573,17 +6562,6 @@ const affiliateProducts = [
         "originalPrice": "---",
         "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/d32f1a159_generated_image.png",
         "link": "https://www.amazon.com/dp/B078TN99F9?ref&tag=teknestorg420-20",
-        "badge": "NEW"
-    },
-    {
-        "id": 9783,
-        "title": "Extreme: 2-lb Amazon Grocery All Purpose Flour $0.95 w/ S&S",
-        "category": "Food & Grocery",
-        "source": "Slickdeals Food",
-        "price": "$0.95",
-        "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/d32f1a159_generated_image.png",
-        "link": "https://www.amazon.com/Amazon-Bra..._puis?th=1&tag=teknestorg420-20",
         "badge": "NEW"
     },
     {
@@ -8578,17 +8556,6 @@ const affiliateProducts = [
         "badge": "NEW"
     },
     {
-        "id": 3606,
-        "title": "Epic: New: Ridge Wallet - Rodeo Red $95.00",
-        "category": "Other",
-        "source": "Ridge Gear",
-        "price": "$95.00",
-        "originalPrice": "---",
-        "image": "https://cdn.shopify.com/s/files/1/0613/6213/files/Rodeo-Red-Wallet-THUMBNAIL.jpg?v=1758796361",
-        "link": "https://www.ridge.com/products/rodeo-red?ref=moment_partner_2026",
-        "badge": "HOT"
-    },
-    {
         "id": 3474,
         "title": "Insane: Amazon Prime Members: The Game Awards Nominees Sale up to 50% Off & More + Free S&H",
         "category": "Other",
@@ -10424,17 +10391,6 @@ const affiliateProducts = [
         "image": "https://cdn.shopify.com/s/files/1/0404/1101/files/MW75B_TUMI_800x800_Hero.png?v=1769444695",
         "link": "https://www.masterdynamic.com/products/mw75-tumi?ref=moment_partner_2026",
         "badge": "TOP PICK"
-    },
-    {
-        "id": 3842,
-        "title": "Savage: Artistro Watercolor Paint Set with Palette & Brush Pens (50 Colors) $17 ",
-        "category": "Other",
-        "source": "Slickdeals",
-        "price": "$17",
-        "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
-        "link": "https://www.amazon.com/dp/B0GZY7XXZ9?tag=teknestorg420-20",
-        "badge": "VIRAL"
     },
     {
         "id": 8219,
@@ -15464,17 +15420,6 @@ const affiliateProducts = [
         "badge": "NEW"
     },
     {
-        "id": 9530,
-        "title": "Elite: 3-Pk 12\" Multipet Plush Holiday Loofa Dog Toys $5 ",
-        "category": "Toys & Fun",
-        "source": "Slickdeals Toys",
-        "price": "$5",
-        "originalPrice": "---",
-        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/ac0310018_generated_image.png",
-        "link": "https://www.walmart.com/ip/Multip...0118521180?ref=money_maker_2026",
-        "badge": "NEW"
-    },
-    {
         "id": 8174,
         "title": "Must-Have: Vibrant Life Holiday Pet Sweater for Dogs & Cats (various) $2 + Free Pickup",
         "category": "Fashion",
@@ -15539,6 +15484,303 @@ const affiliateProducts = [
         "image": "https://cdn.shopify.com/s/files/1/0404/1101/files/MH40G1_Hero_1200x1200_V2.png?v=1763576920",
         "link": "https://www.masterdynamic.com/products/mh40-over-ear-headphones?ref=moment_partner_2026",
         "badge": "NEW"
+    },
+    {
+        "id": 4150,
+        "title": "Elite: Costco Members: Men's adidas Terrex Insulated Puffer Jacket (various sizes) $35 + Free S&H",
+        "category": "Fashion",
+        "source": "Slickdeals Fashion",
+        "price": "$35",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/108234b53_generated_image.png",
+        "link": "https://www.costco.com/p/-/adidas...or%3Ablack?ref=money_maker_2026",
+        "badge": "NEW"
+    },
+    {
+        "id": 1774,
+        "title": "Unbeatable: New: MW75 TUMI $750.00",
+        "category": "Other",
+        "source": "Master & Dynamic",
+        "price": "$750.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0404/1101/files/MW75B_TUMI_800x800_Hero.png?v=1769444695",
+        "link": "https://www.masterdynamic.com/products/mw75-tumi?ref=moment_partner_2026",
+        "badge": "NEW"
+    },
+    {
+        "id": 2045,
+        "title": "Insane: New: Ridge Wallet - Year of the Pig $95.00",
+        "category": "Other",
+        "source": "Ridge Gear",
+        "price": "$95.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0613/6213/files/Year_of_the_Pig-Wallet-RenderFront_a1715675-34b9-4482-b822-9c4f55d90448.webp?v=1797629274",
+        "link": "https://www.ridge.com/products/year-of-the-pig?ref=moment_partner_2026",
+        "badge": "NEW"
+    },
+    {
+        "id": 7492,
+        "title": "Brutal: New: MW50+ $299.00",
+        "category": "Other",
+        "source": "Master & Dynamic",
+        "price": "$299.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0404/1101/files/MW50_S2_Hero-On-Ear_1200x1200_V2.png?v=1763056954",
+        "link": "https://www.masterdynamic.com/products/mw50-wireless-on-and-over-ear-headphones?ref=moment_partner_2026",
+        "badge": "VIRAL"
+    },
+    {
+        "id": 9783,
+        "title": "Brutal: New: Ridge Wallet - Year of the Dog $95.00",
+        "category": "Other",
+        "source": "Ridge Gear",
+        "price": "$95.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0613/6213/files/Year_of_the_Dog-Wallet-RenderFront_d8451c4f-8235-4723-9ba2-ab2133c57d85.webp?v=1797629274",
+        "link": "https://www.ridge.com/products/year-of-the-dog?ref=moment_partner_2026",
+        "badge": "VIRAL"
+    },
+    {
+        "id": 8145,
+        "title": "Legendary: New: MH40 Wired $299.00",
+        "category": "Tech",
+        "source": "Master & Dynamic",
+        "price": "$299.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0404/1101/files/MH40G1_Hero_1200x1200_V2.png?v=1763576920",
+        "link": "https://www.masterdynamic.com/products/mh40-over-ear-headphones?ref=moment_partner_2026",
+        "badge": "HOT"
+    },
+    {
+        "id": 4261,
+        "title": "Must-Have: Prime Members: 808-Pc LEGO Creator 3 in 1 Cozy House Building Set $42 + Free S&H",
+        "category": "Toys & Fun",
+        "source": "Slickdeals Home",
+        "price": "$42",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/ac0310018_generated_image.png",
+        "link": "https://www.amazon.com/dp/B0BLJ6CCXZ?tag=teknestorg420-20",
+        "badge": "SALE"
+    },
+    {
+        "id": 7612,
+        "title": "Epic: Select Home Depot Stores: 2-Pack Gearwrench OBD2 Bluetooth Diagnostic Tester $28 (Pricing/Availability Will Vary)",
+        "category": "Tech",
+        "source": "Slickdeals Temu",
+        "price": "$28",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/3eb0f4921_generated_image.png",
+        "link": "https://www.amazon.com/dp/B085TG89H4?tag=teknestorg420-20",
+        "badge": "NEW"
+    },
+    {
+        "id": 5076,
+        "title": "Epic: New: Special Release: 2027 Maven Calendar (12 Prints - 5x7\") $44.00",
+        "category": "Other",
+        "source": "Ugmonk",
+        "price": "$44.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0167/4484/files/maven1.jpg?v=1796846136",
+        "link": "https://ugmonk.com/products/2027-maven-calendar-prints?ref=moment_partner_2026",
+        "badge": "HOT"
+    },
+    {
+        "id": 7282,
+        "title": "Epic: 12-Mo Xbox Game Pass Essential Membership (Email Delivery) $58.70 ",
+        "category": "Tech",
+        "source": "Slickdeals Toys",
+        "price": "$58.70",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/9bd0fb41b_generated_image.png",
+        "link": "https://www.newegg.com/microsoft/...6888351003?ref=money_maker_2026",
+        "badge": "VIRAL"
+    },
+    {
+        "id": 9530,
+        "title": "Must-Have: 3-Piece 16-oz  Chemical Guys Leather & Interior Care Bundle $24 ",
+        "category": "Other",
+        "source": "Slickdeals Fashion",
+        "price": "$24",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
+        "link": "https://www.amazon.com/dp/B0CVQXF2HJ?tag=teknestorg420-20",
+        "badge": "BEST SELLER"
+    },
+    {
+        "id": 3543,
+        "title": "Unbeatable: New: Ridge Wallet + KeyCase - Year of the Fire Goat $195.00",
+        "category": "Other",
+        "source": "Ridge Gear",
+        "price": "$195.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0613/6213/files/YearoftheFireGoat-DDK-Render1.webp?v=1797979503",
+        "link": "https://www.ridge.com/products/wallet-keycase-year-of-the-fire-goat?ref=moment_partner_2026",
+        "badge": "HOT"
+    },
+    {
+        "id": 6090,
+        "title": "Unbeatable: New: MW09 TUMI $450.00",
+        "category": "Other",
+        "source": "Master & Dynamic",
+        "price": "$450.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0404/1101/files/MW09B_TUMI-PDP_1350x1350_case.png?v=1734540611",
+        "link": "https://www.masterdynamic.com/products/mw09-tumi?ref=moment_partner_2026",
+        "badge": "HOT"
+    },
+    {
+        "id": 2355,
+        "title": "Legendary: New: Ridge Wallet - Year of the Rooster $95.00",
+        "category": "Other",
+        "source": "Ridge Gear",
+        "price": "$95.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0613/6213/files/Year_of_the_Rooster-Wallet-RenderFront_659736b9-6d93-45d3-8f09-e1eed896519d.webp?v=1797629274",
+        "link": "https://www.ridge.com/products/year-of-the-rooster?ref=moment_partner_2026",
+        "badge": "HOT"
+    },
+    {
+        "id": 4746,
+        "title": "Legendary: New: Analog Discovery Bundle (Silver) $199.00",
+        "category": "Other",
+        "source": "Ugmonk",
+        "price": "$199.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0167/4484/files/discovery-silver.jpg?v=1797365318",
+        "link": "https://ugmonk.com/products/analog-discovery-bundle-silver?ref=moment_partner_2026",
+        "badge": "NEW"
+    },
+    {
+        "id": 8154,
+        "title": "Viral: 50-Pack Homexcel Microfiber Cleaning Cloth (12.5 x 12.5\", Multicolor) $15 ",
+        "category": "Other",
+        "source": "Slickdeals Home",
+        "price": "$15",
+        "originalPrice": "---",
+        "image": "https://m.media-amazon.com/images/I/81kJi3x893L.jpg",
+        "link": "https://www.amazon.com/dp/B09YHTQ?tag=teknestorg420-20",
+        "badge": "NEW"
+    },
+    {
+        "id": 7249,
+        "title": "Insane: Open Box: 55\" Onn 4K 60Hz LCD Smart TV (55S4V1) $113.15 + Free S&H",
+        "category": "Tech",
+        "source": "Slickdeals",
+        "price": "$113.15",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/634adaf28_generated_image.png",
+        "link": "https://www.ebay.com/itm/127808243764?mkcid=1&mkrid=711-53200-19255-0&campid=4tima",
+        "badge": "SALE"
+    },
+    {
+        "id": 3842,
+        "title": "Extreme: Pre-Order: Metroid Ravenous (Switch 2) $59.90 + Free S&H",
+        "category": "Other",
+        "source": "Slickdeals Toys",
+        "price": "$59.90",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
+        "link": "https://www.amazon.com/dp/B0HJ9V4W8G?tag=teknestorg420-20",
+        "badge": "NEW"
+    },
+    {
+        "id": 5946,
+        "title": "Unbeatable: New: Analog Annual Refill (12 Task Packs + Weekly Cards) $99.00",
+        "category": "Other",
+        "source": "Ugmonk",
+        "price": "$99.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0167/4484/files/annual-refill1.jpg?v=1797369122",
+        "link": "https://ugmonk.com/products/analog-annual-refill-bundle?ref=moment_partner_2026",
+        "badge": "BEST SELLER"
+    },
+    {
+        "id": 1191,
+        "title": "Epic: MSI Claw 8 AI+ A2VM Gaming Handheld: 8\" FHD+, Ultra 7-258V, Arc 140V, 32GB, 1TB $1050 + Free S&H",
+        "category": "Other",
+        "source": "Slickdeals Toys",
+        "price": "$1050",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/4d9de39ba_generated_image.png",
+        "link": "https://www.bestbuy.com/product/c...ku/6608225?ref=money_maker_2026",
+        "badge": "VIRAL"
+    },
+    {
+        "id": 3905,
+        "title": "Legendary: New: Analog Discovery Bundle (Black) $199.00",
+        "category": "Other",
+        "source": "Ugmonk",
+        "price": "$199.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0167/4484/files/discovery-blk.jpg?v=1797368735",
+        "link": "https://ugmonk.com/products/analog-discovery-bundle-black?ref=moment_partner_2026",
+        "badge": "HOT"
+    },
+    {
+        "id": 3606,
+        "title": "Epic: New: Ridge Wallet - Year of the Monkey $95.00",
+        "category": "Other",
+        "source": "Ridge Gear",
+        "price": "$95.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0613/6213/files/Year_of_the_Monkey-Wallet-RenderFront_9a0e9114-8bf5-434e-a0de-b14b5800f408.webp?v=1797629274",
+        "link": "https://www.ridge.com/products/year-of-the-monkey?ref=moment_partner_2026",
+        "badge": "SALE"
+    },
+    {
+        "id": 4394,
+        "title": "Unbeatable: 3-Month Xbox Game Pass Ultimate Membership (Email Delivery) $52.60 ",
+        "category": "Tech",
+        "source": "Slickdeals Toys",
+        "price": "$52.60",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/9bd0fb41b_generated_image.png",
+        "link": "https://www.newegg.com/microsoft-...6832350399?ref=money_maker_2026",
+        "badge": "SALE"
+    },
+    {
+        "id": 7772,
+        "title": "Exclusive: 1200-Pc LEGO Star Wars Grogu (Mandalorian Apprentice) Building Set from $74.50 + Free S&H",
+        "category": "Toys & Fun",
+        "source": "Slickdeals Toys",
+        "price": "$74.50",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/ac0310018_generated_image.png",
+        "link": "https://www.amazon.com/dp/B0FMYVKFVT?tag=teknestorg420-20",
+        "badge": "VIRAL"
+    },
+    {
+        "id": 4247,
+        "title": "Exclusive: New: MH40 APPLIED ART FORMS $399.00",
+        "category": "Tech",
+        "source": "Master & Dynamic",
+        "price": "$399.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0404/1101/files/MH40W2-AAF1_PDP_1350x1350_Hero.png?v=1761926777",
+        "link": "https://www.masterdynamic.com/products/mh40-applied-art-forms?ref=moment_partner_2026",
+        "badge": "TOP PICK"
+    },
+    {
+        "id": 6729,
+        "title": "Elite: New: Analog Discovery Bundle (Walnut) $199.00",
+        "category": "Other",
+        "source": "Ugmonk",
+        "price": "$199.00",
+        "originalPrice": "---",
+        "image": "https://cdn.shopify.com/s/files/1/0167/4484/files/discovery-1_9e6b76f4-2e16-46e9-89ea-2883cde9ee6c.jpg?v=1797363943",
+        "link": "https://ugmonk.com/products/analog-discovery-bundle?ref=moment_partner_2026",
+        "badge": "TOP PICK"
+    },
+    {
+        "id": 5075,
+        "title": "Elite: Forza Horizon 6 (Xbox Series X) $42 + Free S&H",
+        "category": "Tech",
+        "source": "Slickdeals Toys",
+        "price": "$42",
+        "originalPrice": "---",
+        "image": "https://media.base44.com/images/public/6a477d0a1f5ba6a40fc0b08e/9bd0fb41b_generated_image.png",
+        "link": "https://www.amazon.com/dp/B0GHC1548X?tag=teknestorg420-20",
+        "badge": "TOP PICK"
     }
 ];
 
